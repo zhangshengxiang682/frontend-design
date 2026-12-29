@@ -1,0 +1,326 @@
+{
+  "text": [
+    {
+      "file": "references/standards.md",
+      "sha256": "0ddc18ce29d12cc7031aa26f44163af3c4745c7e6f192e7113f198dfdf220fee",
+      "title": "从成品学什么",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "manual/intro.txt",
+      "sha256": "3d36b9df217a60fe9b82b8be35657ceaf28149dfd6d8e0ed18464c7ad3f93216",
+      "title": "快速调用",
+      "pages": [
+        2,
+        2
+      ]
+    },
+    {
+      "file": "SKILL.md",
+      "sha256": "1410381e09b7205c2bb627bde7a73c2aaf8b72b409eed919d0b00ac6aa1f2d59",
+      "title": "Skill 正文",
+      "pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "file": "references/studio.md",
+      "sha256": "d3a1b83dfdfc136daa80a96519b2cf8f8361b73f4c11cf7493f481c287eeafaf",
+      "title": "实图与选稿",
+      "pages": [
+        4,
+        6
+      ]
+    },
+    {
+      "file": "references/critique.md",
+      "sha256": "420665c9f621a39eb4ed79c5653ed393b70acaf1fc7b07e34ade558575fe20ec",
+      "title": "怎样把一稿磨到成品",
+      "pages": [
+        6,
+        8
+      ]
+    },
+    {
+      "file": "references/direction.md",
+      "sha256": "e0e42715892654d687cc9dc2bff49c1bf088f4ea607eaf548799902ffcc075cc",
+      "title": "视觉与构图",
+      "pages": [
+        8,
+        10
+      ]
+    },
+    {
+      "file": "references/typography.md",
+      "sha256": "b68a708e0002e0bddd5b9b40793048f57a77e637e9abd09a47f0e7efb25193f9",
+      "title": "字体与排印",
+      "pages": [
+        10,
+        14
+      ]
+    },
+    {
+      "file": "references/content.md",
+      "sha256": "ab3a9751941f9c7c6cc9ba52c625c2bf5118c95bc2bd6c23e6cc5f133c740d7d",
+      "title": "文字与内容",
+      "pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "file": "references/product.md",
+      "sha256": "8533f3342a909156b476a1463e16df8ca27ff5206d6c10e9a6f023e171084cfb",
+      "title": "在使用过程中评设计",
+      "pages": [
+        15,
+        17
+      ]
+    },
+    {
+      "file": "references/flows.md",
+      "sha256": "6794bccc0a269634dd8ce3355fa89f60c48353901af26d276539cf4562da27e1",
+      "title": "任务与交互",
+      "pages": [
+        17,
+        19
+      ]
+    },
+    {
+      "file": "references/toolkit.md",
+      "sha256": "ca0567d4d3bf0277c5c534f8323b377b8d1d55093a34e86c7576dd4b84919a40",
+      "title": "组件、视觉资源与动效",
+      "pages": [
+        19,
+        21
+      ]
+    },
+    {
+      "file": "references/verification.md",
+      "sha256": "98745954871fe30ea49fc60e516af93e4ac48ef5347b9730cd727fe51bb45d41",
+      "title": "在真实界面验收",
+      "pages": [
+        21,
+        25
+      ]
+    },
+    {
+      "file": "manual/exercises.txt",
+      "sha256": "62040de41aaa5263bbbea723e4a81a91e896801dd368d5905ba5965e90530003",
+      "title": "互动练习",
+      "pages": [
+        25,
+        28
+      ]
+    },
+    {
+      "file": "manual/typelab.txt",
+      "sha256": "5139a007cc5edd3a183a38770d7892acad92be6e68eea05c045fff542453afe4",
+      "title": "字体试排",
+      "pages": [
+        28,
+        29
+      ]
+    },
+    {
+      "file": "manual/index.txt",
+      "sha256": "2b9c876eb339f12a0451278df7019c2dd01cc075bf516a23f57666044d370c09",
+      "title": "资料索引",
+      "pages": [
+        29,
+        33
+      ]
+    },
+    {
+      "file": "manual/credits.txt",
+      "sha256": "b1fdb59c6b7856f5fe53f70b0e8e14c2356c878ac2fea16ad2b83f585ef9040f",
+      "title": "图像与字体来源",
+      "pages": [
+        33,
+        38
+      ]
+    }
+  ],
+  "views": [
+    {
+      "file": "manual/views/times.jpg",
+      "title": "两种数字宽度。回看同一页的数字对照，可改变时间和整段宽度。",
+      "originals": []
+    },
+    {
+      "file": "manual/views/type.jpg",
+      "title": "四款字体，同一句话。试排可改字重、字号和字距。",
+      "originals": []
+    },
+    {
+      "file": "manual/views/screens.jpg",
+      "title": "松汀旅舍、小满修理铺、版外字展、禾仓工作台、弧面台灯、字里小刊",
+      "originals": [
+        "assets/stay.jpg",
+        "assets/repair.jpg",
+        "assets/lettering.jpg",
+        "assets/queue.jpg",
+        "assets/tilt.jpg",
+        "assets/reading.jpg"
+      ]
+    },
+    {
+      "file": "manual/views/compare.jpg",
+      "title": "同一份内容怎样选稿、两种预约体验",
+      "originals": [
+        "assets/selection.jpg",
+        "assets/continuity.jpg"
+      ]
+    },
+    {
+      "file": "manual/views/letters.jpg",
+      "title": "字距、断行与数字、菜谱选 D · 大字和小字分工",
+      "originals": [
+        "assets/optics.jpg",
+        "assets/typeproof.jpg"
+      ]
+    },
+    {
+      "file": "manual/views/work.jpg",
+      "title": "同一间客房，三种看法、何时把空间留给图像、换一个要求，重新选一次",
+      "originals": [
+        "assets/modes.jpg",
+        "assets/purpose.jpg",
+        "assets/record.jpg"
+      ]
+    },
+    {
+      "file": "manual/views/results.jpg",
+      "title": "商品页的四个状态、预览、导出和实际使用、读数与实时反馈",
+      "originals": [
+        "assets/sequence.jpg",
+        "assets/output.jpg",
+        "assets/meter.jpg"
+      ]
+    },
+    {
+      "file": "manual/views/cases-a.jpg",
+      "title": "互动练习 · 渡口唱片、渡口电台、折幕小剧场、夜航影展、Rapport、半勺菜谱",
+      "originals": []
+    },
+    {
+      "file": "manual/views/cases-b.jpg",
+      "title": "互动练习 · 松汀旅舍、小满修理铺、弧面台灯、禾仓工作台、字里小刊、版外字展、练琴节拍器",
+      "originals": []
+    }
+  ],
+  "media": [
+    {
+      "file": "manual/views/times.jpg",
+      "sha256": "2895de89777c9d937780d1031829a6f82bb595b318b6b83516143ea19957d02a"
+    },
+    {
+      "file": "manual/views/type.jpg",
+      "sha256": "30e80243ffd84bf2408b2695b003e0dfc1f80bab16ae542c544a8a4d624bce73"
+    },
+    {
+      "file": "manual/views/screens.jpg",
+      "sha256": "279c185414b78bc80e9e3becab8eb84e347c538dc5c0751c4101c7cb92778a28"
+    },
+    {
+      "file": "manual/views/compare.jpg",
+      "sha256": "9ce235011ca0e9c027d1d54e32cb83179c0adcf0dbf2e41b22c4658be2f824c9"
+    },
+    {
+      "file": "manual/views/letters.jpg",
+      "sha256": "a1680b3e1a0e79d50241f01b791a8281c202711f9099a38285cf39881c2aafa3"
+    },
+    {
+      "file": "manual/views/work.jpg",
+      "sha256": "a0e55b6c7fe31e13cf1e4ecbadc37959933acc1f6de75b91d304ed35ca74ead5"
+    },
+    {
+      "file": "manual/views/results.jpg",
+      "sha256": "8c2e78dda45c73d9c82cd4f333852ccbb50796462e0632a022d4dd2d8e434dbe"
+    },
+    {
+      "file": "manual/views/cases-a.jpg",
+      "sha256": "73c9799ae335ca3d18938781aecd8921df8d397db7318e17db292d3409a27ece"
+    },
+    {
+      "file": "manual/views/cases-b.jpg",
+      "sha256": "ae11e651ff3604679f3195533aa1a9c2d2ad52e1bb91d4de1115b5585256ff35"
+    },
+    {
+      "file": "assets/stay.jpg",
+      "sha256": "40496f2ce56dc93bc1419253141ad93aec461061839352013c90e29fd9140138"
+    },
+    {
+      "file": "assets/repair.jpg",
+      "sha256": "a0b55187dd4add0b72f6ea63bbaa80932869ce4288f0f20c59984e0417685f20"
+    },
+    {
+      "file": "assets/lettering.jpg",
+      "sha256": "aec8376392461e46cad4a373bf6dd3c46f46208849af27875300a9c1b8556dc7"
+    },
+    {
+      "file": "assets/queue.jpg",
+      "sha256": "7d1de3e2dd216aa89502503a2225b7d5eb784d8429ae6cf079e24eeaff81736f"
+    },
+    {
+      "file": "assets/tilt.jpg",
+      "sha256": "219829b7995b6b70d2014de7451f0db87422ce48d516c456d7d0ca740a5740cf"
+    },
+    {
+      "file": "assets/reading.jpg",
+      "sha256": "955645cb50ae904ed65e0f453b9c4afa3f8ccbb7a25b04d8e38a0569f7afc3e5"
+    },
+    {
+      "file": "assets/selection.jpg",
+      "sha256": "97f9a092ad784d9f1b8b3e7b98b76245ac3f8234082eaf29d208d9adc907c15e"
+    },
+    {
+      "file": "assets/continuity.jpg",
+      "sha256": "c4fa37960e5ebfd9b8a7e71456cf8d7a270de53debec8c63c1b83bb0170afe20"
+    },
+    {
+      "file": "assets/optics.jpg",
+      "sha256": "722c9f9ff2fe45958b62cb00aa3962941623da1aefd89c6f5a417bf9286dc3b8"
+    },
+    {
+      "file": "assets/typeproof.jpg",
+      "sha256": "1c4e21310cd03069ea2ed81aded6680e60dc59bf5b42f4e22f8c5028f905b1f2"
+    },
+    {
+      "file": "assets/modes.jpg",
+      "sha256": "2bf3a324eb1a19edad75bcb08a9414ddbf8c4f38857e4d05606686a54e0fac8c"
+    },
+    {
+      "file": "assets/purpose.jpg",
+      "sha256": "4fdfc6d4ba853a8fd8736404b696c18d3e971f35be272b061d04132733774fdf"
+    },
+    {
+      "file": "assets/record.jpg",
+      "sha256": "d2e8c729c4493ca1f5746f3948d8df2d6dfb1ace1c30605a994e7364ba98953b"
+    },
+    {
+      "file": "assets/sequence.jpg",
+      "sha256": "3ab620ab0353722697331bbd296d0f0248239501adc1a4c58d0d428b1c423589"
+    },
+    {
+      "file": "assets/output.jpg",
+      "sha256": "b4bc42d88bbcdd17761f64c9a6f7fce0d14935f2dce82f347df1c886740b551c"
+    },
+    {
+      "file": "assets/meter.jpg",
+      "sha256": "1f9cfb0b809b194b7dc9ed49b5d5bed9e073f65a6eb731f7d91918c5016d6ef3"
+    },
+    {
+      "file": "manual/index.html",
+      "sha256": "d18b3deef25b2612c1e336787682d496f109f07a73f14891079bcfa82b960e93"
+    },
+    {
+      "file": "manual/order.txt",
+      "sha256": "abb9e933199ee37b6907bb19e716bf5d27ae75caf3dd7d8fb4a0592543061537"
+    }
+  ]
+}
