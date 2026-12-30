@@ -11,7 +11,7 @@
     },
     {
       "file": "manual/intro.txt",
-      "sha256": "6636d44518ded3d6915b4f3413209485310614dc641530d72351858bfdea4dc1",
+      "sha256": "87c7892a1f0542f8c8f96b31a7a9be2b7f7b4d96acceb061e29c281d95c34f5b",
       "title": "快速调用",
       "pages": [
         2,
@@ -20,11 +20,11 @@
     },
     {
       "file": "SKILL.md",
-      "sha256": "65d93f2d627f0b82f466abf123ab1207645183ab33c102bd4e76890f7f14c967",
+      "sha256": "bb64492148c3b2f263b9c0ee18cbccb3e9831e43311b1776d836e56780e2a764",
       "title": "Skill 正文",
       "pages": [
         3,
-        4
+        5
       ]
     },
     {
@@ -32,17 +32,17 @@
       "sha256": "d3a1b83dfdfc136daa80a96519b2cf8f8361b73f4c11cf7493f481c287eeafaf",
       "title": "实图与选稿",
       "pages": [
-        4,
-        6
+        5,
+        7
       ]
     },
     {
       "file": "references/critique.md",
-      "sha256": "420665c9f621a39eb4ed79c5653ed393b70acaf1fc7b07e34ade558575fe20ec",
+      "sha256": "2b554ce7e25781972d8c828f148a0c1c20b7ae179503b74379e1304e70935ce6",
       "title": "怎样把一稿磨到成品",
       "pages": [
         7,
-        8
+        9
       ]
     },
     {
@@ -50,7 +50,7 @@
       "sha256": "e0e42715892654d687cc9dc2bff49c1bf088f4ea607eaf548799902ffcc075cc",
       "title": "视觉与构图",
       "pages": [
-        8,
+        9,
         11
       ]
     },
@@ -60,7 +60,7 @@
       "title": "字体与排印",
       "pages": [
         11,
-        14
+        15
       ]
     },
     {
@@ -68,17 +68,17 @@
       "sha256": "ab3a9751941f9c7c6cc9ba52c625c2bf5118c95bc2bd6c23e6cc5f133c740d7d",
       "title": "文字与内容",
       "pages": [
-        14,
+        15,
         16
       ]
     },
     {
       "file": "references/product.md",
-      "sha256": "8533f3342a909156b476a1463e16df8ca27ff5206d6c10e9a6f023e171084cfb",
+      "sha256": "5236cb118ef7162148b939d195c921853a065ae3614278120d6dc36fa34182bd",
       "title": "在使用过程中评设计",
       "pages": [
         16,
-        18
+        19
       ]
     },
     {
@@ -86,8 +86,8 @@
       "sha256": "6794bccc0a269634dd8ce3355fa89f60c48353901af26d276539cf4562da27e1",
       "title": "任务与交互",
       "pages": [
-        18,
-        20
+        19,
+        21
       ]
     },
     {
@@ -95,8 +95,8 @@
       "sha256": "10792a8de11fb0fa27f5c6705231a2f69f1b79b4d3c3035449ff2dfbb1acc4b8",
       "title": "布局复审与细节精修",
       "pages": [
-        20,
-        21
+        21,
+        22
       ]
     },
     {
@@ -104,8 +104,8 @@
       "sha256": "5fab8ef18fabe8923c9ace208bb51cbe5c1f01e082bae1a5476e2ae964d1ef5b",
       "title": "动效编排与手感",
       "pages": [
-        21,
-        23
+        22,
+        24
       ]
     },
     {
@@ -113,8 +113,8 @@
       "sha256": "218b3d9b680d922c52dc374c8c44004a3ecc30fc82eca28a1a637dac4b9b49dd",
       "title": "组件、视觉资源与动效",
       "pages": [
-        23,
-        24
+        24,
+        25
       ]
     },
     {
@@ -122,8 +122,8 @@
       "sha256": "7a85c051de76b39b1e3383e4dcfe39c6760ad1bb4c2a0849b1d375da4adec4da",
       "title": "在真实界面验收",
       "pages": [
-        24,
-        29
+        25,
+        30
       ]
     },
     {
@@ -131,8 +131,8 @@
       "sha256": "62040de41aaa5263bbbea723e4a81a91e896801dd368d5905ba5965e90530003",
       "title": "互动练习",
       "pages": [
-        29,
-        32
+        30,
+        33
       ]
     },
     {
@@ -140,8 +140,8 @@
       "sha256": "5139a007cc5edd3a183a38770d7892acad92be6e68eea05c045fff542453afe4",
       "title": "字体试排",
       "pages": [
-        32,
-        32
+        33,
+        33
       ]
     },
     {
@@ -149,8 +149,8 @@
       "sha256": "f222c32e0bcdc3c97fc42e4ef6b66f63e0e675ddba7bf520e5fdf7cb139ad5ae",
       "title": "资料索引",
       "pages": [
-        32,
-        37
+        33,
+        38
       ]
     },
     {
@@ -158,8 +158,8 @@
       "sha256": "88ac86f6899a66f59178bd6cd4243923bc3a2a334722f9d7aaf5005548fdaef1",
       "title": "图像与字体来源",
       "pages": [
-        37,
-        41
+        38,
+        42
       ]
     }
   ],
@@ -343,11 +343,11 @@
     },
     {
       "file": "manual/index.html",
-      "sha256": "6d9f2d0ffd07ca1c3e34258a95fe630cc20b2fc05fa053629241d512a2eee9f0"
+      "sha256": "9e269721b160bf764b5bf02dba2a86adf7735bc2e095bb08de8e1fb085b4a67d"
     },
     {
       "file": "manual/order.txt",
-      "sha256": "2f6e5d2230fee32ec1b2d186ce0b7781491600203c742fa01b9f2602d7a5cf6d"
+      "sha256": "721b595a50954f94cc6c811b4f4352dda4894f758c43df7fa9b3765f61d1a260"
     }
   ]
 }

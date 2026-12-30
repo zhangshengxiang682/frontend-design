@@ -1,13 +1,13 @@
 ---
 name: frontend-design
-description: "Design, build, restyle or review frontend UI and UX for websites, apps, dashboards, design systems, individual components and unusual displays. Use for visual direction, typography, copy, interaction, motion, accessibility and UI quality. 设计或开发前端、做网页和应用、按图还原、网页字体选配、写界面文案、去 AI 味、美化、修复交互或评审体验时使用。"
+description: "Design, build, restyle or review frontend UI and UX for websites, apps, dashboards, design systems, individual components and unusual displays. Use for information architecture, navigation, visual direction, typography, copy, interaction, motion, accessibility and UI quality. 设计或开发前端、做网页和应用、规划多模块产品架构与导航、按图还原、网页字体选配、写界面文案、去 AI 味、美化、修复交互或评审体验时使用。"
 ---
 
 # 前端设计与体验
 
 从这次使用的目的出发。把用户给的朴素需求做成有明确气质、经得起细看和实际使用的作品。自主完成需要的设计取舍、实现和复验。用户要成品或明确建议时，给出一个选定的结果。重要假设说清楚，备选留在工作中。用户要比较时，说明各自适用条件。
 
-读完手册，按下文分轮推进。先做出能用的初稿，再分别复审构图、精修细节、编排动效，最后在交付物上复验。
+读完手册，按下文分轮推进。多模块产品在定框架前先比架构。做出能用的初稿，再分别复审构图、精修细节、编排动效，最后在交付物上复验。
 
 ## 开工前，完整读完《前端设计手册》
 
@@ -36,6 +36,12 @@ description: "Design, build, restyle or review frontend UI and UX for websites, 
 - **按图还原或遵循设计系统**，以指定来源为准。同尺寸比较轮廓、比例、字形、颜色、裁切和边距，依据现有规律补缺失的状态与尺寸。
 - **只做方案、文案或评审**，交付指定内容。评审给出影响、位置、依据与可验证的改法，区分实际缺陷和审美取舍。保持原作不变。
 
+## 多模块产品先定整体结构
+
+新建或改版涉及多个业务模块，且整体框架可调整时，**在确定全局导航和页面框架前，按[产品架构与导航](references/product.md#先比较产品架构，再定导航)比较至少两种信息架构**。用同一批内容改变分组、层级或入口关系，两稿分别验证高频操作、跨模块连续操作、低频功能发现和未来扩展。单条任务的两种走法只能验证那条路径。
+
+再固定同一套分组和内容，比较可行的导航布局，例如顶栏与侧栏。看不同模块的工作空间与定位，保留选择依据、代价和改选条件。架构或导航已指定时只比较可调整的部分。局部修补、单一任务或只改样式时，保持原有范围。
+
 ## 决定作品的气质
 
 按[从成品学什么](references/standards.md)观察可比的成熟作品，先看最值得注意的一处，再看普通使用时刻。把证据用在这次最难的决定上。手册的[实图与选稿](references/studio.md)和互动练习只演示特定取舍。按[四项审稿](references/critique.md)对照本题材料，另定构图、字形、密度、色彩和节奏。
@@ -45,7 +51,7 @@ description: "Design, build, restyle or review frontend UI and UX for websites, 
 - **字体**。按[字体与排印](references/typography.md)在目标背景、阅读距离和真实语言下试排。看笔形、字面、节奏、断行、数字与基线。用最需要个性和最需要辨认的两处决定字体分工。相似内容并排试读，核对字形覆盖、实际字重、回退与授权。
 - **使用过程**。判断、比较、创作或反复操作时，按[连续使用](references/product.md)安排前后衔接。涉及交互时按[任务与交互](references/flows.md)设计状态、结果、退出和恢复。按目标平台选择原生能力、现有组件或[组件与动效](references/toolkit.md)中的工具。先想清[动作与节奏](references/motion.md)会怎样影响空间和操作。
 
-方向开放且选择影响很大时，用同一批内容试两种有竞争力的处理。让它们改变观看或操作的顺序。展示作品可换取景和叙事。交互产品把[最能分出差别的一小段](references/product.md#用同一段任务选稿)做出来，走到下一步再选。再试一次最有利于另一稿的合理用法。用真实需求决定哪个优势更重要。证据不足时说明关键假设，保留改选余地。两稿都平庸就重新构思。
+在页面或任务层面，方向开放且选择影响很大时，用同一批内容试两种有竞争力的处理。让它们改变观看或操作的顺序。展示作品可换取景和叙事。交互产品把[最能分出差别的一小段](references/product.md#用同一段任务选稿)做出来，走到下一步再选。再试一次最有利于另一稿的合理用法。用真实需求决定哪个优势更重要。证据不足时说明关键假设，保留改选余地。两稿都平庸就重新构思。
 
 ## 分轮把初稿磨成成品
 
@@ -57,7 +63,7 @@ description: "Design, build, restyle or review frontend UI and UX for websites, 
 
 ### 第二轮　像第一次见到它那样重看布局
 
-暂时放下实现。按[重看构图](references/finish.md#重看构图)对照同类成品，缩小看轮廓，原大看视线走到哪里。用本题材料重做最弱的关系，动一次真正影响体验的变量，如图片取景、信息顺序、行宽、内容密度或操作距离。把两版放在同一条件下看，再换窄处或另一份内容试。哪一版能让人更准确地判断、更想看下去或更顺手？如果普通和乏味来自素材、文案或整体方向，就回到第一轮。
+涉及整体框架时，先把高频页、最占空间的页和深层页并排看。初稿推翻了选型依据，就回到架构和导航重选。再按[重看构图](references/finish.md#重看构图)对照同类成品，缩小看轮廓，原大看视线走到哪里。用本题材料重做最弱的关系，动一次真正影响体验的变量，如图片取景、信息顺序、行宽、内容密度或操作距离。把两版放在同一条件下看，再换窄处或另一份内容试。哪一版能让人更准确地判断、更想看下去或更顺手？如果普通和乏味来自素材、文案或整体方向，就回到第一轮。
 
 ### 第三轮　从字面一直查到最深一层
 
@@ -69,7 +75,7 @@ description: "Design, build, restyle or review frontend UI and UX for websites, 
 
 ### 第五轮　从头使用最终交付物
 
-按[实际验收](references/verification.md)重开成品，从入口走到结果再接下一件。换一批[留出的内容](references/critique.md#换一批内容，再换一个任务)或一种输入条件，比较[两条到达路径](references/verification.md#比较到达同一状态的两条路)。多对象时检查[操作作用于谁](references/verification.md#这次操作到底作用于谁)，挑一句界面承诺[核实结果](references/verification.md#按界面上的承诺反查结果)。回看初稿和最好的中间版本，兼顾整体气质、用字、细节和手感。新问题回到能解决它的那一轮，改后重走受影响的下游路径。优先修误导、阻塞、数据风险和无障碍问题。
+按[实际验收](references/verification.md)重开成品，从入口走到结果再接下一件。做过架构选择时，在成品上重走四种情境，扩展仍用临时样本。换一批[留出的内容](references/critique.md#换一批内容，再换一个任务)或一种输入条件，比较[两条到达路径](references/verification.md#比较到达同一状态的两条路)。多对象时检查[操作作用于谁](references/verification.md#这次操作到底作用于谁)，挑一句界面承诺[核实结果](references/verification.md#按界面上的承诺反查结果)。回看初稿和最好的中间版本，兼顾整体气质、用字、细节和手感。新问题回到能解决它的那一轮，改后重走受影响的下游路径。优先修误导、阻塞、数据风险和无障碍问题。
 
 ### 控制范围与收稿
 
