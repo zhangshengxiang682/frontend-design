@@ -1,4 +1,4 @@
 interface:
   display_name: "前端设计与体验"
-  short_description: "从用途、内容和使用条件决定构图、字体、文案与交互，按实际交付方式检验效果"
-  default_prompt: "请用 $frontend-design。先完整阅读随附的《前端设计手册》并看图，再按真实场景设计、实现和复查。"
+  short_description: "从可用初稿出发，分轮推敲构图、字体、细节、交互和动效，再复验成品"
+  default_prompt: "请用 $frontend-design。先完整阅读《前端设计手册》并看图，按真实场景分轮完成初稿、布局复审、细节精修、动效编排和成品复验。"

@@ -2,7 +2,7 @@
   "text": [
     {
       "file": "references/standards.md",
-      "sha256": "0ddc18ce29d12cc7031aa26f44163af3c4745c7e6f192e7113f198dfdf220fee",
+      "sha256": "8180bd30e32904b1f39c275350f0f49ef4a8768f87fadfbcafcb35db5b45dd59",
       "title": "从成品学什么",
       "pages": [
         1,
@@ -11,19 +11,19 @@
     },
     {
       "file": "manual/intro.txt",
-      "sha256": "3d36b9df217a60fe9b82b8be35657ceaf28149dfd6d8e0ed18464c7ad3f93216",
+      "sha256": "6636d44518ded3d6915b4f3413209485310614dc641530d72351858bfdea4dc1",
       "title": "快速调用",
       "pages": [
         2,
-        2
+        3
       ]
     },
     {
       "file": "SKILL.md",
-      "sha256": "1410381e09b7205c2bb627bde7a73c2aaf8b72b409eed919d0b00ac6aa1f2d59",
+      "sha256": "65d93f2d627f0b82f466abf123ab1207645183ab33c102bd4e76890f7f14c967",
       "title": "Skill 正文",
       "pages": [
-        2,
+        3,
         4
       ]
     },
@@ -41,7 +41,7 @@
       "sha256": "420665c9f621a39eb4ed79c5653ed393b70acaf1fc7b07e34ade558575fe20ec",
       "title": "怎样把一稿磨到成品",
       "pages": [
-        6,
+        7,
         8
       ]
     },
@@ -51,7 +51,7 @@
       "title": "视觉与构图",
       "pages": [
         8,
-        10
+        11
       ]
     },
     {
@@ -59,7 +59,7 @@
       "sha256": "b68a708e0002e0bddd5b9b40793048f57a77e637e9abd09a47f0e7efb25193f9",
       "title": "字体与排印",
       "pages": [
-        10,
+        11,
         14
       ]
     },
@@ -69,7 +69,7 @@
       "title": "文字与内容",
       "pages": [
         14,
-        15
+        16
       ]
     },
     {
@@ -77,8 +77,8 @@
       "sha256": "8533f3342a909156b476a1463e16df8ca27ff5206d6c10e9a6f023e171084cfb",
       "title": "在使用过程中评设计",
       "pages": [
-        15,
-        17
+        16,
+        18
       ]
     },
     {
@@ -86,26 +86,44 @@
       "sha256": "6794bccc0a269634dd8ce3355fa89f60c48353901af26d276539cf4562da27e1",
       "title": "任务与交互",
       "pages": [
-        17,
-        19
+        18,
+        20
       ]
     },
     {
-      "file": "references/toolkit.md",
-      "sha256": "ca0567d4d3bf0277c5c534f8323b377b8d1d55093a34e86c7576dd4b84919a40",
-      "title": "组件、视觉资源与动效",
+      "file": "references/finish.md",
+      "sha256": "10792a8de11fb0fa27f5c6705231a2f69f1b79b4d3c3035449ff2dfbb1acc4b8",
+      "title": "布局复审与细节精修",
       "pages": [
-        19,
+        20,
         21
       ]
     },
     {
-      "file": "references/verification.md",
-      "sha256": "98745954871fe30ea49fc60e516af93e4ac48ef5347b9730cd727fe51bb45d41",
-      "title": "在真实界面验收",
+      "file": "references/motion.md",
+      "sha256": "5fab8ef18fabe8923c9ace208bb51cbe5c1f01e082bae1a5476e2ae964d1ef5b",
+      "title": "动效编排与手感",
       "pages": [
         21,
-        25
+        23
+      ]
+    },
+    {
+      "file": "references/toolkit.md",
+      "sha256": "218b3d9b680d922c52dc374c8c44004a3ecc30fc82eca28a1a637dac4b9b49dd",
+      "title": "组件、视觉资源与动效",
+      "pages": [
+        23,
+        24
+      ]
+    },
+    {
+      "file": "references/verification.md",
+      "sha256": "7a85c051de76b39b1e3383e4dcfe39c6760ad1bb4c2a0849b1d375da4adec4da",
+      "title": "在真实界面验收",
+      "pages": [
+        24,
+        29
       ]
     },
     {
@@ -113,8 +131,8 @@
       "sha256": "62040de41aaa5263bbbea723e4a81a91e896801dd368d5905ba5965e90530003",
       "title": "互动练习",
       "pages": [
-        25,
-        28
+        29,
+        32
       ]
     },
     {
@@ -122,26 +140,26 @@
       "sha256": "5139a007cc5edd3a183a38770d7892acad92be6e68eea05c045fff542453afe4",
       "title": "字体试排",
       "pages": [
-        28,
-        29
+        32,
+        32
       ]
     },
     {
       "file": "manual/index.txt",
-      "sha256": "2b9c876eb339f12a0451278df7019c2dd01cc075bf516a23f57666044d370c09",
+      "sha256": "f222c32e0bcdc3c97fc42e4ef6b66f63e0e675ddba7bf520e5fdf7cb139ad5ae",
       "title": "资料索引",
       "pages": [
-        29,
-        33
+        32,
+        37
       ]
     },
     {
       "file": "manual/credits.txt",
-      "sha256": "b1fdb59c6b7856f5fe53f70b0e8e14c2356c878ac2fea16ad2b83f585ef9040f",
+      "sha256": "88ac86f6899a66f59178bd6cd4243923bc3a2a334722f9d7aaf5005548fdaef1",
       "title": "图像与字体来源",
       "pages": [
-        33,
-        38
+        37,
+        41
       ]
     }
   ],
@@ -203,6 +221,11 @@
       ]
     },
     {
+      "file": "manual/views/boundary.jpg",
+      "title": "同一次切换的中间帧。看看「文章」二字，离线手册的动效章节可拖动复查。",
+      "originals": []
+    },
+    {
       "file": "manual/views/cases-a.jpg",
       "title": "互动练习 · 渡口唱片、渡口电台、折幕小剧场、夜航影展、Rapport、半勺菜谱",
       "originals": []
@@ -241,6 +264,10 @@
     {
       "file": "manual/views/results.jpg",
       "sha256": "8c2e78dda45c73d9c82cd4f333852ccbb50796462e0632a022d4dd2d8e434dbe"
+    },
+    {
+      "file": "manual/views/boundary.jpg",
+      "sha256": "b4287d9a4566cbea0b8f21d6bc0bbb8cfffc5d36cb0096b70cb7a7e25b726a9f"
     },
     {
       "file": "manual/views/cases-a.jpg",
@@ -316,11 +343,11 @@
     },
     {
       "file": "manual/index.html",
-      "sha256": "d18b3deef25b2612c1e336787682d496f109f07a73f14891079bcfa82b960e93"
+      "sha256": "6d9f2d0ffd07ca1c3e34258a95fe630cc20b2fc05fa053629241d512a2eee9f0"
     },
     {
       "file": "manual/order.txt",
-      "sha256": "abb9e933199ee37b6907bb19e716bf5d27ae75caf3dd7d8fb4a0592543061537"
+      "sha256": "2f6e5d2230fee32ec1b2d186ce0b7781491600203c742fa01b9f2602d7a5cf6d"
     }
   ]
 }

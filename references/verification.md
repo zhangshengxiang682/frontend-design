@@ -154,6 +154,29 @@ for row in trace["samples"]:
 - **看交接是否顺畅**。`focus` 表示焦点在对象内，`center` 表示中点命中本身或后代。透明度只读元素自身，父级遮挡、命中与实际可见需要分别复核。用真实输入检查关闭后谁接手下一步。
 - **知道证据范围**。默认最多采 2.5 秒，也可指定 `limit_ms`，最长 10 秒，约 600 条上限。达到限制或跨文档后检查 `cutShort`。读取布局会影响时序。采样帮助定位变化，无法证明每帧实际显示效果或流畅度。最后关掉采样，以原速再做一遍。
 
+## 把一次过渡停在交接处
+
+在可重置的本地测试页里，用浏览器动画面板或项目的动画测试接口，停在几个元素**相遇**的时刻。先用较慢速度找到交接点，再前后微调。比如[滑块与文字](motion.md#看滑块经过的那个字)，单看位置和透明度查不出黑字被黑底盖住。保留这一帧和前后两帧，换一种实现停在同一位置比较。
+
+下面的片段只用于自己控制的临时样例。假设页面有一个只改变本地样式的按钮，点击会同步开始一组同文档的 CSS 过渡。把选择器换成实际元素。在同一次脚本执行中触发并暂停，以免短动画已经结束。
+
+```js
+const panel = document.querySelector('.preview')
+const before = new Set(panel.getAnimations({ subtree: true }))
+panel.querySelector('button').click()
+const group = panel.getAnimations({ subtree: true }).filter(a =>
+  !before.has(a) && a.timeline === document.timeline &&
+  a.playbackRate === 1 && Number.isFinite(a.effect?.getComputedTiming().endTime)
+)
+for (const a of group) a.pause()
+function inspectAt(ms) {
+  for (const a of group) a.currentTime = ms
+}
+inspectAt(80)
+```
+
+等下一次渲染后看图。再试 `inspectAt(120)`，按实物调整。用同一时刻给整组取样，保留各自的延迟和先后。测试后重新载入样例。这里主动改了播放进度，程序触发也省略了真实指针路径。结果只用于画面诊断。异步挂载、脚本逐帧绘制、滚动驱动和进入另一文档需用对应的调试工具。最后恢复原速，用真实输入验证响应、取消和终态。
+
 ## 同尺寸看稿
 
 可用 [compare.py](../scripts/compare.py) 把两组本地截图做成离线 HTML，只依赖 Python 标准库。先用同一组尺寸采集，例如保留第一稿后再改代码，或分别打开两处本地预览。

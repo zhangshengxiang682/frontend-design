@@ -62,6 +62,13 @@ The Type 的行长演示　用具体数字检查汉字、标点和字距对一�
 Adobe 的字号试读　比较具体字形、阅读尺寸与小字号可辨性。　Typekit 字体 试排　https://blog.typekit.com/2011/11/09/type-study-sizing-the-legible-letter/
 
 文字与交互
+Jakub 的视觉对齐实验　图标重心、边角、数字和过渡的局部对照。　Jakub Krehel 细节 字体　https://jakub.kr/writing/details-that-make-interfaces-feel-better
+间距刻度　沿用统一的空间尺度，按内容关系和断点选档。　Carbon 排版 留白 间隔　https://carbondesignsystem.com/elements/spacing/overview/
+展开式导航　用按钮展开网站导航链接，试键盘路径。　WAI APG 网站 导航 disclosure　https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation/
+菜单键盘模式　应用的菜单、菜单栏、子菜单和焦点交接。　WAI APG 二级 三级 键盘　https://www.w3.org/WAI/ARIA/apg/patterns/menubar/
+安全三角　看指针如何跨过相邻项进入深层菜单。　Smashing Magazine 路径 菜单　https://www.smashingmagazine.com/2023/08/better-context-menus-safe-triangles/
+safePolygon　判断指针是否朝向浮层，检查保护范围与点击。　Floating UI useHover 悬停 子菜单　https://floating-ui.com/docs/useHover
+Rauno 的交互观察　从实际输入、遮挡和身体动作审视设计。　Rauno Freiberg 触控 手感　https://rauno.me/craft/interaction-design
 Things 的任务操作　观察新增、指定位置和今天的任务怎样衔接。　任务 触控 手势 插入 Magic Plus Today　https://culturedcode.com/things/features/
 完整核对页　检查多个修改链接的可见位置与读屏名称。　GOV.UK 无障碍 表单 读屏　https://design-system.service.gov.uk/patterns/check-answers/default/
 书写方向　在文档、段落和表单中指定方向。　W3C 国际化 RTL dir 阿拉伯语 多语言　https://www.w3.org/International/questions/qa-html-dir
@@ -117,6 +124,11 @@ Embla　在需要滑动浏览时控制轮播与手势。　图库 轮播 触摸�
 WAI 轮播　给轮播补齐暂停、键盘和状态反馈。　无障碍 图片　https://www.w3.org/WAI/tutorials/carousels/
 
 动效与素材
+Emil 的动作细节　按压、弹层原点和连续查看提示的时机。　Emil Kowalski 反馈 动画　https://emilkowal.ski/ui/7-practical-animation-tips
+Emil 的缓动实验　比较不同缓动曲线如何影响感受。　Emil Kowalski 动效 节奏　https://emilkowal.ski/ui/good-vs-great-animations
+Apple 的弹簧演示　观察手势、收尾、初速度和中断。　WWDC 弹簧 动画　https://developer.apple.com/videos/play/wwdc2023/10158/
+Motion 弹簧参数　用物理参数试阻尼、速度和弹性。　Motion spring 惯性　https://motion.dev/docs/spring
+W3C 的交互动效说明　判断哪些移动可用低动态方式替代。　WCAG 2.3.3 AAA 减弱动态　https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html
 Carbon 动效　怎样为高频操作和强调时刻分别选择动效。　IBM 反馈 动画 motion productive expressive　https://carbondesignsystem.com/elements/motion/overview/
 Windows 动效　窗口和内容怎样在进入、退出、中断时保持关系。　微软 动效 动画 连贯 motion transitions　https://learn.microsoft.com/en-us/windows/apps/design/signature-experiences/motion
 getAnimations()　查元素及其后代此刻的动画，检查中间帧。　MDN 动画 进度 API 中断　https://developer.mozilla.org/en-US/docs/Web/API/Element/getAnimations
