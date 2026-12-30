@@ -11,7 +11,7 @@
     },
     {
       "file": "manual/intro.txt",
-      "sha256": "87c7892a1f0542f8c8f96b31a7a9be2b7f7b4d96acceb061e29c281d95c34f5b",
+      "sha256": "8a418c9733e99fbe8eeae583306e364db7bf9081b34e7a1915e47a255902cce3",
       "title": "快速调用",
       "pages": [
         2,
@@ -20,11 +20,11 @@
     },
     {
       "file": "SKILL.md",
-      "sha256": "bb64492148c3b2f263b9c0ee18cbccb3e9831e43311b1776d836e56780e2a764",
+      "sha256": "0e8f8eb2b07f813f54ee0a028187044a9b8b9f397d947f1d7d6f76c22fcfb92e",
       "title": "Skill 正文",
       "pages": [
         3,
-        5
+        4
       ]
     },
     {
@@ -32,16 +32,16 @@
       "sha256": "d3a1b83dfdfc136daa80a96519b2cf8f8361b73f4c11cf7493f481c287eeafaf",
       "title": "实图与选稿",
       "pages": [
-        5,
-        7
+        4,
+        6
       ]
     },
     {
       "file": "references/critique.md",
-      "sha256": "2b554ce7e25781972d8c828f148a0c1c20b7ae179503b74379e1304e70935ce6",
+      "sha256": "5a61047c4b81f244503804e60d22cc361e4c1c209f5eb597650246a039c2ced7",
       "title": "怎样把一稿磨到成品",
       "pages": [
-        7,
+        6,
         9
       ]
     },
@@ -51,7 +51,7 @@
       "title": "视觉与构图",
       "pages": [
         9,
-        11
+        12
       ]
     },
     {
@@ -59,7 +59,7 @@
       "sha256": "b68a708e0002e0bddd5b9b40793048f57a77e637e9abd09a47f0e7efb25193f9",
       "title": "字体与排印",
       "pages": [
-        11,
+        12,
         15
       ]
     },
@@ -69,7 +69,7 @@
       "title": "文字与内容",
       "pages": [
         15,
-        16
+        17
       ]
     },
     {
@@ -77,8 +77,8 @@
       "sha256": "5236cb118ef7162148b939d195c921853a065ae3614278120d6dc36fa34182bd",
       "title": "在使用过程中评设计",
       "pages": [
-        16,
-        19
+        17,
+        20
       ]
     },
     {
@@ -86,8 +86,8 @@
       "sha256": "6794bccc0a269634dd8ce3355fa89f60c48353901af26d276539cf4562da27e1",
       "title": "任务与交互",
       "pages": [
-        19,
-        21
+        20,
+        22
       ]
     },
     {
@@ -95,8 +95,8 @@
       "sha256": "10792a8de11fb0fa27f5c6705231a2f69f1b79b4d3c3035449ff2dfbb1acc4b8",
       "title": "布局复审与细节精修",
       "pages": [
-        21,
-        22
+        22,
+        23
       ]
     },
     {
@@ -104,8 +104,8 @@
       "sha256": "5fab8ef18fabe8923c9ace208bb51cbe5c1f01e082bae1a5476e2ae964d1ef5b",
       "title": "动效编排与手感",
       "pages": [
-        22,
-        24
+        23,
+        25
       ]
     },
     {
@@ -113,17 +113,17 @@
       "sha256": "218b3d9b680d922c52dc374c8c44004a3ecc30fc82eca28a1a637dac4b9b49dd",
       "title": "组件、视觉资源与动效",
       "pages": [
-        24,
-        25
+        25,
+        26
       ]
     },
     {
       "file": "references/verification.md",
-      "sha256": "7a85c051de76b39b1e3383e4dcfe39c6760ad1bb4c2a0849b1d375da4adec4da",
+      "sha256": "018354b73136cf0f0f99f37f86b7d3f40fc48547034633bae2ce0aaa86b6ead0",
       "title": "在真实界面验收",
       "pages": [
-        25,
-        30
+        26,
+        31
       ]
     },
     {
@@ -131,8 +131,8 @@
       "sha256": "62040de41aaa5263bbbea723e4a81a91e896801dd368d5905ba5965e90530003",
       "title": "互动练习",
       "pages": [
-        30,
-        33
+        31,
+        34
       ]
     },
     {
@@ -140,8 +140,8 @@
       "sha256": "5139a007cc5edd3a183a38770d7892acad92be6e68eea05c045fff542453afe4",
       "title": "字体试排",
       "pages": [
-        33,
-        33
+        34,
+        34
       ]
     },
     {
@@ -149,8 +149,8 @@
       "sha256": "f222c32e0bcdc3c97fc42e4ef6b66f63e0e675ddba7bf520e5fdf7cb139ad5ae",
       "title": "资料索引",
       "pages": [
-        33,
-        38
+        34,
+        39
       ]
     },
     {
@@ -158,8 +158,8 @@
       "sha256": "88ac86f6899a66f59178bd6cd4243923bc3a2a334722f9d7aaf5005548fdaef1",
       "title": "图像与字体来源",
       "pages": [
-        38,
-        42
+        39,
+        43
       ]
     }
   ],
@@ -343,11 +343,157 @@
     },
     {
       "file": "manual/index.html",
-      "sha256": "9e269721b160bf764b5bf02dba2a86adf7735bc2e095bb08de8e1fb085b4a67d"
+      "sha256": "5cd0200657b1901f98abdb1790c5f9d364e2185d239d8d3055f0ed6cb9873b64"
     },
     {
       "file": "manual/order.txt",
-      "sha256": "721b595a50954f94cc6c811b4f4352dda4894f758c43df7fa9b3765f61d1a260"
+      "sha256": "f302686c9a5b95bf36a44d5afd5985d5918c2760debbb914836efe57f2cb1d88"
     }
-  ]
+  ],
+  "local": {
+    "core": {
+      "title": "局部必读核心",
+      "sections": [
+        [
+          "references/product.md",
+          "在最普通的位置建立品质"
+        ],
+        [
+          "references/verification.md",
+          "选合适的证据"
+        ]
+      ],
+      "images": []
+    },
+    "button": {
+      "title": "按钮与图标",
+      "sections": [
+        [
+          "references/finish.md",
+          "原大看字面和空隙"
+        ],
+        [
+          "references/verification.md",
+          "查按钮为什么跳动"
+        ]
+      ],
+      "images": []
+    },
+    "table": {
+      "title": "表格列与对齐",
+      "sections": [
+        [
+          "references/flows.md",
+          "工作台、后台、仪表盘"
+        ],
+        [
+          "references/typography.md",
+          "裁短以后还认得出来吗"
+        ],
+        [
+          "references/typography.md",
+          "三处容易漏看的细节"
+        ]
+      ],
+      "images": [
+        "assets/optics.jpg"
+      ]
+    },
+    "type": {
+      "title": "字体与排印",
+      "sections": [
+        [
+          "references/typography.md",
+          "三处容易漏看的细节"
+        ],
+        [
+          "references/typography.md",
+          "加载与回退"
+        ]
+      ],
+      "images": [
+        "assets/optics.jpg"
+      ]
+    },
+    "copy": {
+      "title": "文案与提示",
+      "sections": [
+        [
+          "references/content.md",
+          "选语气、删套话"
+        ],
+        [
+          "references/content.md",
+          "为同一件事写一整条流程"
+        ]
+      ],
+      "images": []
+    },
+    "spacing": {
+      "title": "间距与边界",
+      "sections": [
+        [
+          "references/finish.md",
+          "原大看字面和空隙"
+        ],
+        [
+          "references/finish.md",
+          "找到必须一直看见的部分"
+        ]
+      ],
+      "images": []
+    },
+    "menu": {
+      "title": "菜单与子菜单",
+      "sections": [
+        [
+          "references/finish.md",
+          "走到二级和三级"
+        ],
+        [
+          "references/product.md",
+          "从键盘和触屏走完"
+        ]
+      ],
+      "images": []
+    },
+    "form": {
+      "title": "表单与字段反馈",
+      "sections": [
+        [
+          "references/flows.md",
+          "注册、表单、预约、设置"
+        ],
+        [
+          "references/flows.md",
+          "用情境决定状态"
+        ]
+      ],
+      "images": []
+    },
+    "motion": {
+      "title": "局部动效",
+      "sections": [
+        [
+          "references/motion.md",
+          "同一个动作试两次"
+        ],
+        [
+          "references/motion.md",
+          "看滑块经过的那个字"
+        ],
+        [
+          "references/motion.md",
+          "让中途改变主意也顺手"
+        ],
+        [
+          "references/motion.md",
+          "看中间，也看人手"
+        ]
+      ],
+      "images": [
+        "manual/views/boundary.jpg"
+      ]
+    }
+  }
 }

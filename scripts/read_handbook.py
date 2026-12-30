@@ -85,6 +85,62 @@ def log_parts(path, version, issued, total):
     print(f"{msg}。记录只核对页码。请自行确认正文完整可见，并逐张查看图版。")
 
 
+def section(text, title):
+    """取指定小节的原文，含下级标题。重复、改名或空节都需人工核对。"""
+    heads = list(re.finditer(r"^(#{2,3}) +([^\n]+)$", text, re.M))
+    matches = [h for h in heads if h[2].strip() == title]
+    if len(matches) != 1:
+        raise ValueError("请核对小节标题 " + title)
+    mark = matches[0]
+    end = next((h.start() for h in heads if h.start() > mark.start()
+                and len(h[1]) <= len(mark[1])), len(text))
+    if not text[mark.end():end].strip():
+        raise ValueError("小节缺少正文 " + title)
+    return text[mark.start():end].rstrip()
+
+
+def local_read(root, manifest, requested, version):
+    """按手册固定清单读取必读核心与指定小节，合并重复项。"""
+    topics = manifest.get("local", {})
+    choices = [k for k in topics if k != "core"]
+    if "core" not in topics or not choices:
+        raise ValueError("缺少局部阅读清单，请核对版本。")
+    if not requested or any(k not in choices for k in requested):
+        raise ValueError("局部主题可选 " + "、".join(choices) + "。可同时指定多项。")
+    keys = list(dict.fromkeys(["core"] + requested))
+    text = {r["file"]: r for r in manifest["text"]}
+    media = {r["file"]: r for r in manifest["media"]}
+    docs, sections, images = {}, {}, {}
+    for key in keys:
+        topic = topics[key]
+        if not topic["sections"]:
+            raise ValueError("缺少必读小节 " + key)
+        for name, title in topic["sections"]:
+            if name not in text or not re.fullmatch(r"references/[a-z0-9_-]+\.md", name):
+                raise ValueError("局部阅读源文件有误 " + name)
+            if name not in docs:
+                docs[name] = text_part(root, text[name])
+            if (name, title) not in sections:
+                sections[name, title] = section(docs[name], title)
+        for name in topic["images"]:
+            if name not in media or not re.fullmatch(r"(?:assets|manual/views)/[a-z0-9_-]+\.jpg", name):
+                raise ValueError("局部配图路径有误 " + name)
+            if name not in images and sha((root / name).read_bytes()) != media[name]["sha256"]:
+                raise ValueError("请核对局部配图 " + name)
+            images[name] = None
+    n = len(sections)
+    print(f"《前端设计手册》 {version} · 局部小改 · " + "、".join(topics[k]["title"] for k in keys))
+    for i, ((source, title), body) in enumerate(sections.items(), 1):
+        print(f"\n◆ {i}/{n}　{source}\n{body}\n【小节 {i}/{n} 完】")
+    if images:
+        print("\n用看图工具查看以下配图，再核对实际界面。")
+        for name in images:
+            print(name)
+    else:
+        print("\n本组无指定图版，直接核对实际界面。")
+    print(f"【局部阅读结束 · {n} 节 · {len(images)} 图】仅覆盖指定范围。发现影响扩大，转入完整流程。")
+
+
 def run():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -92,11 +148,18 @@ def run():
     parser.add_argument("--pages", metavar="N-M", help="从 1 开始，可读单页或一段连续页。")
     parser.add_argument("--record", type=Path, metavar="FILE", help="可选。在指定的任务临时文件中记录本版输出的页码。")
     parser.add_argument("--check", action="store_true", help="另核对图版、原图和离线手册文件。")
+    parser.add_argument("--local", nargs="+", metavar="TOPIC",
+                        help="局部小改可选 button、table、type、copy、spacing、menu、form、motion，可合并，如 --local button motion")
     args = parser.parse_args()
+    if args.local and (args.pages is not None or args.record is not None):
+        parser.error("--local 与全册的 --pages、--record 分开使用。")
     try:
         data = (MANUAL / "manifest.json").read_bytes().replace(b"\r\n", b"\n")
         manifest = json.loads(data.decode("utf-8"))
         version = sha(data)[:12]
+        if args.local and not args.check:
+            local_read(ROOT, manifest, args.local, version)
+            return
         pages = paginate(content(ROOT, manifest))
         total = len(pages)
         if total == 0:
@@ -107,9 +170,12 @@ def run():
                     raise ValueError("附件与目录不一致，请直接核对 " + item["file"])
             print("图版、原图与离线手册已核对。")
         issued = []
+        if args.local:
+            local_read(ROOT, manifest, args.local, version)
+            return
         if args.pages is None:
             print(f"《前端设计手册》 版本 {version} · 文字 {total} 页")
-            print("按顺序完整阅读。每次读 1–3 页，核对每页末行。可用 --pages 1-3、--pages 4-6 依次继续。")
+            print("完整任务按顺序通读。每次读 1–3 页，核对每页末行。可用 --pages 1-3、--pages 4-6 依次继续。")
             print("尾页不足三页时自动结束。允许写临时文件时，每批加同一个 --record 路径，只记录本版输出页码。")
             print((MANUAL / "order.txt").read_text(encoding="utf-8").strip())
         else:
@@ -135,7 +201,7 @@ def run():
             sys.stdout.flush()
         if args.record is not None:
             log_parts(args.record, version, issued, total)
-    except (OSError, KeyError, ValueError) as exc:
+    except (OSError, KeyError, ValueError, TypeError) as exc:
         parser.error(str(exc) + "  可直接按 manual/order.txt 阅读。")
 
 
