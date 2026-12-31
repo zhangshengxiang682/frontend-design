@@ -54,11 +54,11 @@ PAGE = """<!doctype html>
 body{margin:0;color:var(--ink);background:#eeefef;font:15px/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
 header{position:sticky;top:0;z-index:2;display:flex;align-items:center;flex-wrap:wrap;gap:8px 22px;background:white;border-bottom:1px solid var(--line);padding:12px var(--pad)}
 h1{font-size:18px;line-height:1.4;margin:0 auto 0 0;letter-spacing:-.02em}
-button,select{font:inherit;min-height:39px;background:#fff;border-radius:4px;cursor:pointer;color:inherit}
+button{font:inherit;min-height:39px;background:#fff;border-radius:4px;cursor:pointer;color:inherit}
 button{border:none;padding:7px 16px;background:none;font-weight:500}
 button:hover{background:#fff}
 button[aria-pressed=true]{background:var(--ink);color:white}
-select{padding:5px 10px;border:1px solid #858b90;max-width:51vw}
+
 label{display:flex;align-items:center;gap:6px;white-space:nowrap;cursor:pointer;min-height:36px;font-size:14px}
 input{accent-color:#2452c1;cursor:pointer;margin:0;width:17px;height:17px}
 :focus-visible{outline:3px solid #2666e4;outline-offset:2px}
@@ -103,21 +103,47 @@ figcaption{font-size:14px;font-weight:500;padding-bottom:8px;overflow-wrap:anywh
  p{margin:0 0 14px}
 }
 @media(max-height:510px){header{position:static}}
+#pick{border:none;padding:0;margin:0 0 14px;min-width:0}
+#pick legend{float:left;font-weight:600;line-height:40px;padding:0 16px 0 0}
+#pick div{display:flex;flex-wrap:wrap;gap:6px 8px}
+#pick label{position:relative;min-width:0;max-width:100%;font-variant-numeric:tabular-nums;cursor:pointer}
+#pick input{scroll-margin-block:180px 28px;position:absolute;inset:0;appearance:none;width:100%;height:100%;opacity:0}
+#pick span{display:flex;align-items:center;padding:0 13px 0 7px;border-radius:7px;border:1px solid #cfd4dc;background:#fff;color:#384352;min-height:40px}
+#pick input:checked+span{color:#1747b2;background:#ebf1ff;border-color:#7294e0}
+#pick input:checked+span:before,.toggles input:checked:after{content:"";width:6px;height:10px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg);box-sizing:border-box}
+#pick span:before{content:"";width:6px;margin-right:9px}
+#pick input:checked+span:before{margin-right:9px}
+#pick input:focus-visible+span{outline:2px solid var(--ink);outline-offset:2px}
+.toggles input{appearance:none;border:1px solid #7d8893;border-radius:4px;display:grid;place-content:center;background:white}
+.toggles input:checked{background:#2452c1;border-color:#2452c1;color:white}
+#position{appearance:none;background:transparent;min-height:36px;border-radius:4px}
+#position::-webkit-slider-runnable-track{height:5px;border-radius:5px;background:linear-gradient(to right,#2452c1 0 var(--split),#d9dee6 var(--split) 100%)}
+#position::-moz-range-track{height:5px;border-radius:5px;background:linear-gradient(to right,#2452c1 0 var(--split),#d9dee6 var(--split) 100%)}
+#position::-webkit-slider-thumb{appearance:none;width:18px;height:18px;margin-top:-6.5px;background:#2452c1;border:2px solid white;border-radius:50%;box-shadow:0 1px 4px #0003}
+#position::-moz-range-thumb{width:14px;height:14px;background:#2452c1;border:2px solid white;border-radius:50%;box-shadow:0 1px 4px #0003}
+@media(hover:hover){#pick input:hover+span{border-color:#3862bc}.toggles label:hover{color:#1747b2}}
+@media(prefers-reduced-motion:no-preference){#pick span,.toggles input,button{transition:background-color 120ms,color 120ms}}
+@media(max-width:560px){#pick legend{float:none}#mode button{padding-inline:12px;min-height:40px}#pick span{min-height:44px}.toggles label{min-height:40px}}
+@media(forced-colors:active){.toggles input,#position{appearance:auto}.toggles input:checked:after{display:none}#pick input:checked+span{border-color:Highlight}}
 </style>
 <header>
 <h1>同尺寸看稿</h1>
-<label>画幅<select id="pick"><option value="">全部</option>%%PICK%%</select></label>
 <div id="mode" aria-label="显示模式" role="group"><button data-mode="" aria-pressed="true">并排</button><button data-mode="over" aria-pressed="false">叠看</button><button data-mode="one a" aria-pressed="false">A</button><button data-mode="one b" aria-pressed="false">B</button></div>
 <label id="split" hidden>A<input type="range" id="position" min="0" max="100" value="50" aria-label="左侧 A 的显示比例">B</label>
 <div class="toggles"><label><input type="checkbox" id="grey">灰阶</label><label><input type="checkbox" id="blur">看大形</label><label><input type="checkbox" id="real">原尺寸</label></div>
 </header>
 <main>
+%%PICK%%
 <p id="tip">先看主角与留白。选 A 或 B 看单张，切换原尺寸检查细节。</p>
 %%FRAMES%%
 </main>
 <script>
 const q=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
-const setPosition=()=>q('main').style.setProperty('--split',q('#position').value+'%');
+const setPosition=()=>{
+ const fraction=q('#position').value+'%';
+ document.documentElement.style.setProperty('--split',fraction);
+ q('#position').setAttribute('aria-valuetext','A 占 '+fraction);
+};
 function paint(){
  const mode=q('[aria-pressed=true]').dataset.mode;
  q('main').className=mode+(q('#grey').checked?' grey':'')+(q('#blur').checked?' blur':'')+(q('#real').checked?' real':'');
@@ -126,7 +152,8 @@ function paint(){
  const overlay=mode==='over';
  q('#tip').textContent=overlay?'拖动图面或调节滑杆看同一处的变化。滑杆支持方向键。':'先看主角与留白。选 A 或 B 看单张，切换原尺寸检查细节。';
  if(q('#real').checked)q('#tip').textContent+=' 图片按原始像素显示，画面较宽时可以左右滚动。';
- all('section').forEach(s=>s.hidden=q('#pick').value!==''&&s.id!==q('#pick').value);
+ const chosen=q('#pick input:checked')?.value || '';
+ all('section').forEach(s=>s.hidden=!!chosen && s.id!==chosen);
  resize();
 }
 function resize(){
@@ -151,7 +178,7 @@ all('.board').forEach(el=>{
  };
  el.onpointermove=e=>{if(el.hasPointerCapture(e.pointerId)&&!q('#split').hidden)move(e)};
 });
-all('input,select').forEach(el=>el.oninput=el.id==='position'?setPosition:paint);
+all('input').forEach(el=>el.oninput=el.id==='position'?setPosition:paint);
 addEventListener('resize',resize);paint();
 </script></html>
 """
@@ -166,7 +193,7 @@ def build(pairs, labels):
         if (w, h) != dims:
             raise ValueError(f"Different dimensions: {w}x{h} vs {dims[0]}x{dims[1]}. Recapture with identical viewports.")
         title = f"{w} × {h}"
-        options.append(f'<option value="v{i}">{title}</option>')
+        options.append(f'<label><input type="radio" name="size" value="v{i}"><span>{title}</span></label>')
         parts = []
         for key, label, src in zip("AB", labels, (first, second)):
             parts.append(f'<figure><figcaption>{key}　{label}</figcaption>'
@@ -175,7 +202,12 @@ def build(pairs, labels):
                       f'<span class="names">A · {labels[0]}　 B · {labels[1]}</span></h2>'
                       f'<div class="viewport" role="region" aria-label="{title} 对照">'
                       f'<div class="board">{"".join(parts)}</div></div></section>')
-    return PAGE.replace("%%PICK%%", "".join(options)).replace("%%FRAMES%%", "\n".join(frames))
+    chooser = ""
+    if len(options) > 1:
+        chooser = ('<fieldset id="pick"><legend>画幅</legend><div>'
+                   '<label><input type="radio" name="size" checked value=""><span>全部</span></label>'
+                   + "".join(options) + "</div></fieldset>")
+    return PAGE.replace("%%PICK%%", chooser).replace("%%FRAMES%%", "\n".join(frames))
 
 
 def main():

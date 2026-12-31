@@ -1,4 +1,4 @@
 interface:
   display_name: "前端设计与体验"
   short_description: "明确的小改聚焦原问题与相邻状态，完整设计分轮打磨架构、布局、字体、交互和动效"
-  default_prompt: "请用 $frontend-design。先完整阅读 SKILL.md。明确的局部小改读完核心、对应小节和配图，复现并复查。完整任务通读全册、查看全部图版，按范围比较架构并分轮验证。"
+  default_prompt: "请用 $frontend-design。先完整阅读 SKILL.md。明确的局部小改读完核心、对应小节和配图，复现并复查。完整任务通读全册、查看全部图版，按范围比较架构并分轮验证。逐类检查实际使用状态，打开选择面板，试改选、取消和返回。"

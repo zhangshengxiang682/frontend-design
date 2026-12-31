@@ -20,7 +20,7 @@
     },
     {
       "file": "SKILL.md",
-      "sha256": "0e8f8eb2b07f813f54ee0a028187044a9b8b9f397d947f1d7d6f76c22fcfb92e",
+      "sha256": "2123667c2f14b05564cc9588226c75e03c8f2e3c22cebba8714fa21dac11a7a0",
       "title": "Skill 正文",
       "pages": [
         3,
@@ -29,7 +29,7 @@
     },
     {
       "file": "references/studio.md",
-      "sha256": "d3a1b83dfdfc136daa80a96519b2cf8f8361b73f4c11cf7493f481c287eeafaf",
+      "sha256": "e03065032aa7a90127a3674a4eed328b47a5298238a81fc95c059fe0784abcaa",
       "title": "实图与选稿",
       "pages": [
         4,
@@ -38,11 +38,11 @@
     },
     {
       "file": "references/critique.md",
-      "sha256": "5a61047c4b81f244503804e60d22cc361e4c1c209f5eb597650246a039c2ced7",
+      "sha256": "d7074408193e467183ae3031d12b5d2b442c28262fd3f4bb7d1864344209f6f4",
       "title": "怎样把一稿磨到成品",
       "pages": [
         6,
-        9
+        10
       ]
     },
     {
@@ -50,7 +50,7 @@
       "sha256": "e0e42715892654d687cc9dc2bff49c1bf088f4ea607eaf548799902ffcc075cc",
       "title": "视觉与构图",
       "pages": [
-        9,
+        10,
         12
       ]
     },
@@ -60,7 +60,7 @@
       "title": "字体与排印",
       "pages": [
         12,
-        15
+        16
       ]
     },
     {
@@ -68,7 +68,7 @@
       "sha256": "ab3a9751941f9c7c6cc9ba52c625c2bf5118c95bc2bd6c23e6cc5f133c740d7d",
       "title": "文字与内容",
       "pages": [
-        15,
+        16,
         17
       ]
     },
@@ -83,7 +83,7 @@
     },
     {
       "file": "references/flows.md",
-      "sha256": "6794bccc0a269634dd8ce3355fa89f60c48353901af26d276539cf4562da27e1",
+      "sha256": "7e8c9aea8f50ee9bb2ac3d56888994516ab8aa37552f55fc63bf2abeb1c0ba32",
       "title": "任务与交互",
       "pages": [
         20,
@@ -92,47 +92,47 @@
     },
     {
       "file": "references/finish.md",
-      "sha256": "10792a8de11fb0fa27f5c6705231a2f69f1b79b4d3c3035449ff2dfbb1acc4b8",
+      "sha256": "ad1441e20d121e7e5fa1dfc68903afaab0291ae08970bcf07e508de91eb924f1",
       "title": "布局复审与细节精修",
       "pages": [
         22,
-        23
-      ]
-    },
-    {
-      "file": "references/motion.md",
-      "sha256": "5fab8ef18fabe8923c9ace208bb51cbe5c1f01e082bae1a5476e2ae964d1ef5b",
-      "title": "动效编排与手感",
-      "pages": [
-        23,
         25
       ]
     },
     {
-      "file": "references/toolkit.md",
-      "sha256": "218b3d9b680d922c52dc374c8c44004a3ecc30fc82eca28a1a637dac4b9b49dd",
-      "title": "组件、视觉资源与动效",
+      "file": "references/motion.md",
+      "sha256": "918e18ef02e470eeca9ded9f6895671a5cb67c6330f0ca053e5d5269d6796b2f",
+      "title": "动效编排与手感",
       "pages": [
         25,
-        26
+        27
+      ]
+    },
+    {
+      "file": "references/toolkit.md",
+      "sha256": "37f662504c65c54112c761407879a6736c916cf85644610d1590ca5c5cb823af",
+      "title": "组件、视觉资源与动效",
+      "pages": [
+        27,
+        28
       ]
     },
     {
       "file": "references/verification.md",
-      "sha256": "018354b73136cf0f0f99f37f86b7d3f40fc48547034633bae2ce0aaa86b6ead0",
+      "sha256": "9842d49fc377adf1e83d7c0fb3f5c599c03bfe4a923f1d9857cbeaa2250359fd",
       "title": "在真实界面验收",
       "pages": [
-        26,
-        31
+        28,
+        34
       ]
     },
     {
       "file": "manual/exercises.txt",
-      "sha256": "62040de41aaa5263bbbea723e4a81a91e896801dd368d5905ba5965e90530003",
+      "sha256": "77b6a19bd63a91a859181ffa506297bdba56c88179fa755204d78626fbd6689c",
       "title": "互动练习",
       "pages": [
-        31,
-        34
+        34,
+        37
       ]
     },
     {
@@ -140,17 +140,17 @@
       "sha256": "5139a007cc5edd3a183a38770d7892acad92be6e68eea05c045fff542453afe4",
       "title": "字体试排",
       "pages": [
-        34,
-        34
+        37,
+        37
       ]
     },
     {
       "file": "manual/index.txt",
-      "sha256": "f222c32e0bcdc3c97fc42e4ef6b66f63e0e675ddba7bf520e5fdf7cb139ad5ae",
+      "sha256": "6ffaf028eb871150ebff5d048bd0ff1543369bb5d4f431adf8b2dc7569440a47",
       "title": "资料索引",
       "pages": [
-        34,
-        39
+        37,
+        42
       ]
     },
     {
@@ -158,8 +158,8 @@
       "sha256": "88ac86f6899a66f59178bd6cd4243923bc3a2a334722f9d7aaf5005548fdaef1",
       "title": "图像与字体来源",
       "pages": [
-        39,
-        43
+        42,
+        46
       ]
     }
   ],
@@ -196,10 +196,11 @@
     },
     {
       "file": "manual/views/letters.jpg",
-      "title": "字距、断行与数字、菜谱选 D · 大字和小字分工",
+      "title": "字距与断行、菜谱中大字和小字的分工、四种选择面板",
       "originals": [
         "assets/optics.jpg",
-        "assets/typeproof.jpg"
+        "assets/typeproof.jpg",
+        "assets/choices.jpg"
       ]
     },
     {
@@ -239,75 +240,75 @@
   "media": [
     {
       "file": "manual/views/times.jpg",
-      "sha256": "2895de89777c9d937780d1031829a6f82bb595b318b6b83516143ea19957d02a"
+      "sha256": "edbfeee32b54b0d5ddf9d5907d4afa6770275ad5523eae2730335368cde45148"
     },
     {
       "file": "manual/views/type.jpg",
-      "sha256": "30e80243ffd84bf2408b2695b003e0dfc1f80bab16ae542c544a8a4d624bce73"
+      "sha256": "0bf9b5372825a4f869dbfea67333d45016f9ff66ca7cd6365ac5fd9fc77bbadc"
     },
     {
       "file": "manual/views/screens.jpg",
-      "sha256": "279c185414b78bc80e9e3becab8eb84e347c538dc5c0751c4101c7cb92778a28"
+      "sha256": "9ad1f159573d0b8f20638b8187e840dd1eca72a358dff6e1a1915c47b5d0b1d6"
     },
     {
       "file": "manual/views/compare.jpg",
-      "sha256": "9ce235011ca0e9c027d1d54e32cb83179c0adcf0dbf2e41b22c4658be2f824c9"
+      "sha256": "a1c93cf709739a984e0a5bac421a2d271db63839b797ed86a880739109d19135"
     },
     {
       "file": "manual/views/letters.jpg",
-      "sha256": "a1680b3e1a0e79d50241f01b791a8281c202711f9099a38285cf39881c2aafa3"
+      "sha256": "5efae46d237f5767a43ba21e60c19d9615a20c92cf0d6274958d4175ff75b1f3"
     },
     {
       "file": "manual/views/work.jpg",
-      "sha256": "a0e55b6c7fe31e13cf1e4ecbadc37959933acc1f6de75b91d304ed35ca74ead5"
+      "sha256": "f8e634f1d010d4988a6887e77d9b5d7f7b6d23d261794489bbd3449f5f5bb8fa"
     },
     {
       "file": "manual/views/results.jpg",
-      "sha256": "8c2e78dda45c73d9c82cd4f333852ccbb50796462e0632a022d4dd2d8e434dbe"
+      "sha256": "52a3ffe4b48f7f3b165977df8f0c2a7111cf19b17f27ab5e06928b04ebb77434"
     },
     {
       "file": "manual/views/boundary.jpg",
-      "sha256": "b4287d9a4566cbea0b8f21d6bc0bbb8cfffc5d36cb0096b70cb7a7e25b726a9f"
+      "sha256": "23536ac2e8a5c787ea53d7e6127e117f6a7bb8cc53b51dbe7a90ca94cdc73a6b"
     },
     {
       "file": "manual/views/cases-a.jpg",
-      "sha256": "73c9799ae335ca3d18938781aecd8921df8d397db7318e17db292d3409a27ece"
+      "sha256": "824d0096b644d5e3e833f4a9697ddfb45d67540aafd4fc232d3bb45beee08fde"
     },
     {
       "file": "manual/views/cases-b.jpg",
-      "sha256": "ae11e651ff3604679f3195533aa1a9c2d2ad52e1bb91d4de1115b5585256ff35"
+      "sha256": "e8c389c1c9dcb086b79c677f39be0628f450ec8d5ec030da569d47cbaff25918"
     },
     {
       "file": "assets/stay.jpg",
-      "sha256": "40496f2ce56dc93bc1419253141ad93aec461061839352013c90e29fd9140138"
+      "sha256": "ac5ccc1bb75c4eb95f2cfd9345bb84aa7e1ce8378e1c8aeb46c8d2fa181ff908"
     },
     {
       "file": "assets/repair.jpg",
-      "sha256": "a0b55187dd4add0b72f6ea63bbaa80932869ce4288f0f20c59984e0417685f20"
+      "sha256": "9c74bfe1e40f9ce28f0f25c203f9d8df10d4edcbf26b9c34fa3aa15fa1c7ed9c"
     },
     {
       "file": "assets/lettering.jpg",
-      "sha256": "aec8376392461e46cad4a373bf6dd3c46f46208849af27875300a9c1b8556dc7"
+      "sha256": "e4b3954ad9f60175ee640011aacfb041aa1540168364425b36c8460cab748cdf"
     },
     {
       "file": "assets/queue.jpg",
-      "sha256": "7d1de3e2dd216aa89502503a2225b7d5eb784d8429ae6cf079e24eeaff81736f"
+      "sha256": "c573cbbb133b81340db916d4e6b9869e114e8799a27271759465b515c9b0a5af"
     },
     {
       "file": "assets/tilt.jpg",
-      "sha256": "219829b7995b6b70d2014de7451f0db87422ce48d516c456d7d0ca740a5740cf"
+      "sha256": "463fe76c3d4fa232d23b1033c80edaa4c34d107a88b619b48a2f97a39be1c677"
     },
     {
       "file": "assets/reading.jpg",
-      "sha256": "955645cb50ae904ed65e0f453b9c4afa3f8ccbb7a25b04d8e38a0569f7afc3e5"
+      "sha256": "5935bb37121915324ad81ad7fb93442f85c96e8b4a3c8bb011247d5b73d93c6c"
     },
     {
       "file": "assets/selection.jpg",
-      "sha256": "97f9a092ad784d9f1b8b3e7b98b76245ac3f8234082eaf29d208d9adc907c15e"
+      "sha256": "e0c59c4533f6fcbab4f95366c7d7536b53ddf518b2d09079fd36c1b805a6e69e"
     },
     {
       "file": "assets/continuity.jpg",
-      "sha256": "c4fa37960e5ebfd9b8a7e71456cf8d7a270de53debec8c63c1b83bb0170afe20"
+      "sha256": "ec774f5f64ae82a77206030b057269b25558fb1e1a7be8d69d6ad5c3792944a8"
     },
     {
       "file": "assets/optics.jpg",
@@ -318,36 +319,40 @@
       "sha256": "1c4e21310cd03069ea2ed81aded6680e60dc59bf5b42f4e22f8c5028f905b1f2"
     },
     {
+      "file": "assets/choices.jpg",
+      "sha256": "ff0fcefbb48981af7ed672bcd64637cd72517594e07183a8df31457c89b9655d"
+    },
+    {
       "file": "assets/modes.jpg",
       "sha256": "2bf3a324eb1a19edad75bcb08a9414ddbf8c4f38857e4d05606686a54e0fac8c"
     },
     {
       "file": "assets/purpose.jpg",
-      "sha256": "4fdfc6d4ba853a8fd8736404b696c18d3e971f35be272b061d04132733774fdf"
+      "sha256": "36559725bd1f2033099c3c40d146e1bb59ce169a9dc15044aa369cefcc466b56"
     },
     {
       "file": "assets/record.jpg",
-      "sha256": "d2e8c729c4493ca1f5746f3948d8df2d6dfb1ace1c30605a994e7364ba98953b"
+      "sha256": "f4f54a7ec91a1cece921be47999f6bb24088eaff3b44901d0d857b550379ede3"
     },
     {
       "file": "assets/sequence.jpg",
-      "sha256": "3ab620ab0353722697331bbd296d0f0248239501adc1a4c58d0d428b1c423589"
+      "sha256": "c98a852072724214d68dfa199be49d26789b40bf66c856494bc5678dab001afc"
     },
     {
       "file": "assets/output.jpg",
-      "sha256": "b4bc42d88bbcdd17761f64c9a6f7fce0d14935f2dce82f347df1c886740b551c"
+      "sha256": "2f894b801b153f226bc0c4831dca6b89c407ab5336c6adce4a110de87b1d2ea8"
     },
     {
       "file": "assets/meter.jpg",
-      "sha256": "1f9cfb0b809b194b7dc9ed49b5d5bed9e073f65a6eb731f7d91918c5016d6ef3"
+      "sha256": "8671018abe85f6e364a43c7c24d85f08af979e67a0dd420a37e005f6f01920fb"
     },
     {
       "file": "manual/index.html",
-      "sha256": "5cd0200657b1901f98abdb1790c5f9d364e2185d239d8d3055f0ed6cb9873b64"
+      "sha256": "72cbbf7a0170af1631278fd12809e4f915bd878eebf7eaf3b3e2ca7699cc3f60"
     },
     {
       "file": "manual/order.txt",
-      "sha256": "f302686c9a5b95bf36a44d5afd5985d5918c2760debbb914836efe57f2cb1d88"
+      "sha256": "42d565b561814246fc79a66bf539388afe62c64ff4b6e7e5a02cc6f2588cedb0"
     }
   ],
   "local": {
@@ -444,8 +449,12 @@
       "images": []
     },
     "menu": {
-      "title": "菜单与子菜单",
+      "title": "菜单与选择器",
       "sections": [
+        [
+          "references/finish.md",
+          "把控件打开再定稿"
+        ],
         [
           "references/finish.md",
           "走到二级和三级"
@@ -455,11 +464,17 @@
           "从键盘和触屏走完"
         ]
       ],
-      "images": []
+      "images": [
+        "assets/choices.jpg"
+      ]
     },
     "form": {
       "title": "表单与字段反馈",
       "sections": [
+        [
+          "references/finish.md",
+          "把控件打开再定稿"
+        ],
         [
           "references/flows.md",
           "注册、表单、预约、设置"

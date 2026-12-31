@@ -48,6 +48,48 @@ GEOMETRY = r"""
   }
   const controls = 'button,a[href],input:not([type=hidden]),textarea,select,summary,' +
     '[role=button],[role=link],[role=tab],[role=checkbox],[role=switch]';
+  // Candidate list for human review, including controls below the fold.
+  // Never change focus, open a picker, dispatch events or read field values.
+  const surfaces = {};
+  const targets = new Set();
+  for (const trigger of document.querySelectorAll('[aria-expanded="true"][aria-controls]')) {
+    for (const id of trigger.getAttribute('aria-controls').trim().split(/\s+/)) {
+      if (id) targets.add(document.getElementById(id));
+    }
+  }
+  const popupTypes = new Set(['dialog','listbox','menu','tree','grid']);
+  function inspectControl(el, css, onScreen) {
+    if (!targets.has(el) && !el.matches('select,input,textarea,summary,dialog,[popover],[popovertarget],'+
+      '[aria-haspopup],[aria-expanded],[role],[title]')) return;
+    const type = el.localName, role = el.getAttribute('role');
+    const popup = el.getAttribute('aria-haspopup');
+    let group;
+    if (type === 'select') group = el.multiple || el.size > 1 ? 'nativeList' : 'nativeSelect';
+    else if (type === 'input' && el.list) group = 'nativeSuggestions';
+    else if (type === 'input' && ['date','time','week','month','datetime-local','file','color'].includes(el.type))
+      group = 'nativePicker';
+    else if (['combobox','listbox','menu','dialog','alertdialog','tooltip','slider','switch'].includes(role)) group = role;
+    else if (type === 'dialog' || el.hasAttribute('popover') || targets.has(el)) group = 'panel';
+    else if (el.hasAttribute('popovertarget') || (popup && popup !== 'false') ||
+        el.hasAttribute('aria-expanded') || type === 'summary') group = 'opener';
+    else if (type === 'input' && ['checkbox','radio','range','number','search'].includes(el.type)) group = el.type;
+    else if (el.hasAttribute('title') && el.matches(controls)) group = 'nativeHint';
+    if (!group) return;
+    const record = surfaces[group] ||= {count:0, inViewport:0, examples:[]};
+    record.count++;
+    if (onScreen) record.inViewport++;
+    if (record.examples.length < limit) {
+      const item = {element:path(el), inViewport:onScreen, appearance:css.appearance,
+                    focusInside:el.contains(document.activeElement)};
+      if (popupTypes.has(popup)) item.popup = popup;
+      const open = el.getAttribute('aria-expanded');
+      if (['true','false'].includes(open)) item.expanded = open === 'true';
+      if (type === 'select') item.optionCount = el.options.length;
+      if (Number(css.opacity) === 0) item.transparent = true;
+      if (type === 'input' && group === 'nativePicker') item.type = el.type;
+      record.examples.push(item);
+    }
+  }
   // Compare the text actually drawn inside a control with an explicit aria-label.
   // This small check is for triage only. Referenced or computed names need an AX tree.
   const normalized = s => s.normalize('NFKC').toLowerCase().replace(/[\s,，。、.·:：!?！？]/gu,'');
@@ -114,6 +156,7 @@ GEOMETRY = r"""
     const css = getComputedStyle(el);
     if (css.visibility !== 'visible' || css.display === 'none') continue;
     const onScreen = box.bottom > 0 && box.top < height && box.right > 0 && box.left < width;
+    inspectControl(el, css, onScreen);
     if (onScreen) reviewName(el);
     if (el.localName === 'img') {
       if (!el.hasAttribute('alt')) add('imageMissingAlt', el);
@@ -155,7 +198,7 @@ GEOMETRY = r"""
   return {layoutWidth: width, documentWidth: inlineSize,
           overflowX: Math.max(0, inlineSize - width), hasTitle: !!document.title.trim(),
           hasLang: !!root.lang, viewportMeta: !!document.querySelector('meta[name=viewport]'),
-          counts, samples: flags, smallControlsWithLabel};
+          counts, samples: flags, smallControlsWithLabel, surfaces};
 }
 """
 
@@ -408,6 +451,7 @@ def main():
                 report["pages"].append(row)
                 print(f"{w}x{h}", row.get("error") or row["screenshot"],
                       "overflowX", row.get("overflowX"), "signals", row.get("counts", {}),
+                      "surfaces", {k:v["count"] for k,v in row.get("surfaces", {}).items()},
                       "axe", [v["rule"] for v in row.get("axe", {}).get("violations", [])])
             browser.close()
     except Error as exc:

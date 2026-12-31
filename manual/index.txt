@@ -73,6 +73,8 @@ Things 的任务操作　观察新增、指定位置和今天的任务怎样衔�
 完整核对页　检查多个修改链接的可见位置与读屏名称。　GOV.UK 无障碍 表单 读屏　https://design-system.service.gov.uk/patterns/check-answers/default/
 书写方向　在文档、段落和表单中指定方向。　W3C 国际化 RTL dir 阿拉伯语 多语言　https://www.w3.org/International/questions/qa-html-dir
 bdi　在双向排版中隔离用户输入和未知语言的名称。　W3C 多语种 双向文本 RTL dir 国际化　https://www.w3.org/International/articles/inline-bidi-markup/
+可定制的 select　核对 select 本身和打开后面板的样式、生效条件和回退。　MDN 下拉框 picker　https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Customizable_select
+列表框　核对选项、焦点、键盘移动与选择的关系。　WAI APG listbox　https://www.w3.org/WAI/ARIA/apg/patterns/listbox/
 组合框交互　有建议项的输入框如何选择、确认或关闭，如何区分焦点与选中。　WAI APG combobox 选择 自动补全 搜索 键盘　https://www.w3.org/WAI/ARIA/apg/patterns/combobox/
 键盘与焦点　阅读方向、焦点恢复和多控件之间的键盘移动。　WAI APG focus keyboard 导航 焦点　https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/
 Ant Design 中文文案　选择中文按钮动词、提示语和恰当的语气。　蚂蚁 写作　https://ant.design/docs/spec/copywriting-cn/

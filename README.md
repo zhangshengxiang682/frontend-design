@@ -42,7 +42,11 @@ git -C "$HOME/.agents/skills/frontend-design" pull --ff-only
 
 ## 从初稿到收稿
 
-**明确的局部小改**读完[必读核心与指定小节](references/verification.md#局部小改读哪些内容)并看对应配图，复现并修正后，复查原场景和相邻状态。在技能目录运行 `python -B scripts/read_handbook.py --local button` 或 `--local table` 可以查看对应内容。比如，调整金额列对齐就看表格小节。改变全选范围会影响操作对象，需要完整流程。
+打开一个筛选器，把光标移到另一项，先别确认。你能同时看出原来选了什么、当前指向什么、取消后回到哪里吗？Skill 要求逐类查看[容易漏掉的界面](references/verification.md#检查还有哪些界面没见过)，把[展开后的控件](references/finish.md#把控件打开再定稿)与主页面一起打磨。随附截图工具会列出当前页面的控件线索。
+
+![四个选择现场，分别用勾号和焦点、团体名、重音和配色实样帮助判断](assets/choices.jpg)
+
+**明确的局部小改**读完[必读核心与指定小节](references/verification.md#局部小改读哪些内容)并看对应配图，复现并修正后，复查原场景和相邻状态。在技能目录运行 `python -B scripts/read_handbook.py --local button` 或 `--local table` 可以查看对应内容。表单里的选项用 `--local form menu`，会读到候选面板、键盘操作和字段反馈。改变全选范围会影响操作对象，需要完整流程。
 
 **完整任务**先通读《前端设计手册》、查看全部图版，再按委托范围分轮完成。新设计、整体改版、跨页交互、共享规则变更及影响范围不明的任务都走这条路径。
 
