@@ -195,7 +195,8 @@ def run():
                 print("文字到此结束。核对是否漏页，再逐张看图。")
                 for item in manifest["views"]:
                     print(item["file"], " ", item["title"])
-                print("看完图后回到本题。用实际内容验证一项参照关系、一处需要改变的做法和一个可能推翻选择的场景。")
+                print("看完图后回到本题。先走到结果，按范围比较架构。把必须同时看清的内容放在一起，按实际字形和素材分配空间。")
+                print("用宽窄两种条件试主次和留白。沿同一稿走完初稿、整屏复审、细节、动效和交付复验。按 SKILL.md 执行。")
             else:
                 print("下一批  --pages " + str(stop + 1) + "-" + str(min(total, stop + 3)))
             sys.stdout.flush()

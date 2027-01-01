@@ -61,6 +61,14 @@ $frontend-design
 指出最容易看错的地方，给出复现步骤、影响和修改建议。
 ```
 
+### 它怎样决定页面该长什么样
+
+同一份内容，读文章、比参数和连续处理记录，会得到不同的版面。Codex 先找出用户做判断时必须同时看到的内容，用实际文字和控件试排，再确定[整屏的主次与留白](references/direction.md#按内容分配整屏)。例如一行太长就收窄正文，旁边的对照表仍可独立伸展。两列说明长短不同，比较同一属性时会给短列留出空白，让下一项继续对齐。
+
+日常设计直接用手册里的方法。一个 Codex 会话就能分轮推进，你可以只给需求。指定了参考图或现有规范时按给定基准核对。外部资料可用来追溯方法，涉及真实素材、业务事实或平台能力时仍需按实际环境确认。
+
+这些方法参考了 [Linear 的侧栏改版](https://linear.app/now/behind-the-latest-design-refresh)、[Android 的自适应布局](https://developer.android.com/develop/adaptive-apps/guides/canonical-layouts)、[Apple 的产品比较](https://www.apple.com/airpods/compare/) 和 [GOV.UK 的核对流程](https://design-system.service.gov.uk/patterns/check-answers/)。手册会说明何时适用、怎样调，以及哪些现象意味着该换做法。
+
 ### 它会怎么检查成品
 
 看下图左边的筛选菜单。已经勾选了「重量不符」，用方向键移到「地址待核实」，还没按回车。此时能分清哪个条件正在生效吗？按 `Esc` 退出后，焦点回到了哪里？这些都要[打开控件再检查](references/finish.md#把控件打开再定稿)。
@@ -75,7 +83,7 @@ Codex 负责读手册，按改动范围安排工作。你可以直接说需求�
 
 ## 安装
 
-Codex 已经能选到 `$frontend-design` 时，直接[开始使用](#怎么用)。首次安装请用有仓库访问权限的账号登录 GitHub。
+Codex 已经能选到 `$frontend-design` 时，直接[开始使用](#怎么用)。
 
 1. 在仓库首页选择 **Code → Download ZIP**，解压后找到直接包含 `SKILL.md` 的文件夹。[GitHub 下载图解](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives)
 2. 将这个文件夹改名为 `frontend-design`，**连同里面的手册、图片和脚本一起**放进用户主目录下的 `.agents/skills/`。缺少的目录可以新建。

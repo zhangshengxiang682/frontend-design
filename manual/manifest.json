@@ -2,7 +2,7 @@
   "text": [
     {
       "file": "references/standards.md",
-      "sha256": "8180bd30e32904b1f39c275350f0f49ef4a8768f87fadfbcafcb35db5b45dd59",
+      "sha256": "6ed8fb757162fe026592a4c2b610f8ad15e32903e98a6f933d879fa0f3ce703e",
       "title": "从成品学什么",
       "pages": [
         1,
@@ -11,25 +11,25 @@
     },
     {
       "file": "manual/intro.txt",
-      "sha256": "8a418c9733e99fbe8eeae583306e364db7bf9081b34e7a1915e47a255902cce3",
+      "sha256": "a37e41cf9dd3d852df00534d71644cc20caeb5f2d67aedb343bfd97e25e09c3b",
       "title": "快速调用",
       "pages": [
         2,
-        3
+        2
       ]
     },
     {
       "file": "SKILL.md",
-      "sha256": "2123667c2f14b05564cc9588226c75e03c8f2e3c22cebba8714fa21dac11a7a0",
+      "sha256": "3bc1555849efe8bba7a92808bba3bfd51456b0fd0ee0ffd7dcf8ef639971ab6d",
       "title": "Skill 正文",
       "pages": [
-        3,
+        2,
         4
       ]
     },
     {
       "file": "references/studio.md",
-      "sha256": "e03065032aa7a90127a3674a4eed328b47a5298238a81fc95c059fe0784abcaa",
+      "sha256": "892ed37c75abaec6dd7cd6e3d17c35893f1f559defbdc41cd38f2757602ed3fc",
       "title": "实图与选稿",
       "pages": [
         4,
@@ -38,25 +38,25 @@
     },
     {
       "file": "references/critique.md",
-      "sha256": "d7074408193e467183ae3031d12b5d2b442c28262fd3f4bb7d1864344209f6f4",
+      "sha256": "98f815b6aa66d932910d1973cf9d75406448396a96806af981913d3d4152a3a1",
       "title": "怎样把一稿磨到成品",
       "pages": [
         6,
-        10
+        9
       ]
     },
     {
       "file": "references/direction.md",
-      "sha256": "e0e42715892654d687cc9dc2bff49c1bf088f4ea607eaf548799902ffcc075cc",
+      "sha256": "c58b2a48eb109391e0582e519cfa7ec1a21d0ba7c32149fa980dabb926acb5b3",
       "title": "视觉与构图",
       "pages": [
-        10,
+        9,
         12
       ]
     },
     {
       "file": "references/typography.md",
-      "sha256": "b68a708e0002e0bddd5b9b40793048f57a77e637e9abd09a47f0e7efb25193f9",
+      "sha256": "46763f3dbfb8439c0f0233a5cfc115959135b3e716abb298a66853b7a70d9115",
       "title": "字体与排印",
       "pages": [
         12,
@@ -65,7 +65,7 @@
     },
     {
       "file": "references/content.md",
-      "sha256": "ab3a9751941f9c7c6cc9ba52c625c2bf5118c95bc2bd6c23e6cc5f133c740d7d",
+      "sha256": "baa24aa702a0fac2953d623e762f47890dd6ddc10d338190a8ccb9bba37c6c7f",
       "title": "文字与内容",
       "pages": [
         16,
@@ -74,38 +74,38 @@
     },
     {
       "file": "references/product.md",
-      "sha256": "5236cb118ef7162148b939d195c921853a065ae3614278120d6dc36fa34182bd",
+      "sha256": "93d6bc494fbbdb30ed4b803e56e6bfb8207c5c8b3d15009547a0bf9748aac767",
       "title": "在使用过程中评设计",
       "pages": [
         17,
-        20
+        21
       ]
     },
     {
       "file": "references/flows.md",
-      "sha256": "7e8c9aea8f50ee9bb2ac3d56888994516ab8aa37552f55fc63bf2abeb1c0ba32",
+      "sha256": "ff64e7fbb1ee43a34b7fe17a168a9c6d0e9e44b395105b0f5b8a2dc1d26d097e",
       "title": "任务与交互",
       "pages": [
-        20,
-        22
+        21,
+        23
       ]
     },
     {
       "file": "references/finish.md",
-      "sha256": "ad1441e20d121e7e5fa1dfc68903afaab0291ae08970bcf07e508de91eb924f1",
+      "sha256": "1852775f1330b41e2fa097bb54820a98b323cf0ad113d9b667f77a62731fd74f",
       "title": "布局复审与细节精修",
       "pages": [
-        22,
-        25
+        23,
+        26
       ]
     },
     {
       "file": "references/motion.md",
-      "sha256": "918e18ef02e470eeca9ded9f6895671a5cb67c6330f0ca053e5d5269d6796b2f",
+      "sha256": "247a6a7fc473f00a10d17e6f8dac25c5321e34f12dd8905bd859cfd3461eb280",
       "title": "动效编排与手感",
       "pages": [
-        25,
-        27
+        26,
+        28
       ]
     },
     {
@@ -113,17 +113,17 @@
       "sha256": "37f662504c65c54112c761407879a6736c916cf85644610d1590ca5c5cb823af",
       "title": "组件、视觉资源与动效",
       "pages": [
-        27,
-        28
+        28,
+        29
       ]
     },
     {
       "file": "references/verification.md",
-      "sha256": "9842d49fc377adf1e83d7c0fb3f5c599c03bfe4a923f1d9857cbeaa2250359fd",
+      "sha256": "bf821b67632326f87c2fe4e416451412c00baf6e1987c13759727fac508c0549",
       "title": "在真实界面验收",
       "pages": [
-        28,
-        34
+        29,
+        35
       ]
     },
     {
@@ -131,8 +131,8 @@
       "sha256": "77b6a19bd63a91a859181ffa506297bdba56c88179fa755204d78626fbd6689c",
       "title": "互动练习",
       "pages": [
-        34,
-        37
+        35,
+        38
       ]
     },
     {
@@ -140,8 +140,8 @@
       "sha256": "5139a007cc5edd3a183a38770d7892acad92be6e68eea05c045fff542453afe4",
       "title": "字体试排",
       "pages": [
-        37,
-        37
+        38,
+        38
       ]
     },
     {
@@ -149,8 +149,8 @@
       "sha256": "6ffaf028eb871150ebff5d048bd0ff1543369bb5d4f431adf8b2dc7569440a47",
       "title": "资料索引",
       "pages": [
-        37,
-        42
+        38,
+        43
       ]
     },
     {
@@ -158,8 +158,8 @@
       "sha256": "88ac86f6899a66f59178bd6cd4243923bc3a2a334722f9d7aaf5005548fdaef1",
       "title": "图像与字体来源",
       "pages": [
-        42,
-        46
+        43,
+        47
       ]
     }
   ],
@@ -348,11 +348,11 @@
     },
     {
       "file": "manual/index.html",
-      "sha256": "72cbbf7a0170af1631278fd12809e4f915bd878eebf7eaf3b3e2ca7699cc3f60"
+      "sha256": "08ee89dc589bcf5c00cb08b27d098786b0b593cdad32979a48b3c4303414557c"
     },
     {
       "file": "manual/order.txt",
-      "sha256": "42d565b561814246fc79a66bf539388afe62c64ff4b6e7e5a02cc6f2588cedb0"
+      "sha256": "bd1961467b75e1567d6d6219028022b7dfe60c6866ad2ba3a7b2dc3b6f69ddc2"
     }
   ],
   "local": {
