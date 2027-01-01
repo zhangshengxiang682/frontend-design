@@ -1,371 +1,105 @@
 {
   "text": [
     {
-      "file": "references/standards.md",
-      "sha256": "6ed8fb757162fe026592a4c2b610f8ad15e32903e98a6f933d879fa0f3ce703e",
-      "title": "从成品学什么",
+      "file": "references/product.md",
+      "sha256": "e53b8e53975efd0a05f796acf44e0803db3be0f03821b9c7b9be7ac66afddd8a",
+      "title": "产品结构与路径",
       "pages": [
         1,
-        2
-      ]
-    },
-    {
-      "file": "manual/intro.txt",
-      "sha256": "a37e41cf9dd3d852df00534d71644cc20caeb5f2d67aedb343bfd97e25e09c3b",
-      "title": "快速调用",
-      "pages": [
-        2,
-        2
-      ]
-    },
-    {
-      "file": "SKILL.md",
-      "sha256": "3bc1555849efe8bba7a92808bba3bfd51456b0fd0ee0ffd7dcf8ef639971ab6d",
-      "title": "Skill 正文",
-      "pages": [
-        2,
-        4
-      ]
-    },
-    {
-      "file": "references/studio.md",
-      "sha256": "892ed37c75abaec6dd7cd6e3d17c35893f1f559defbdc41cd38f2757602ed3fc",
-      "title": "实图与选稿",
-      "pages": [
-        4,
-        6
-      ]
-    },
-    {
-      "file": "references/critique.md",
-      "sha256": "98f815b6aa66d932910d1973cf9d75406448396a96806af981913d3d4152a3a1",
-      "title": "怎样把一稿磨到成品",
-      "pages": [
-        6,
-        9
+        1
       ]
     },
     {
       "file": "references/direction.md",
-      "sha256": "c58b2a48eb109391e0582e519cfa7ec1a21d0ba7c32149fa980dabb926acb5b3",
-      "title": "视觉与构图",
+      "sha256": "c8ca0b173e046f5a2af997e901def57ea6cca3506d6872515129c4688e9686dd",
+      "title": "整屏主次与取舍",
       "pages": [
-        9,
-        12
+        2,
+        2
       ]
     },
     {
       "file": "references/typography.md",
-      "sha256": "46763f3dbfb8439c0f0233a5cfc115959135b3e716abb298a66853b7a70d9115",
+      "sha256": "1e36ea2ae99d85d08aa9e97cb87cb2c5eff4a8f7373f593e34f104906e826e11",
       "title": "字体与排印",
       "pages": [
-        12,
-        16
+        3,
+        3
       ]
     },
     {
       "file": "references/content.md",
-      "sha256": "baa24aa702a0fac2953d623e762f47890dd6ddc10d338190a8ccb9bba37c6c7f",
-      "title": "文字与内容",
+      "sha256": "a2cce042ae2d1e2c33652f8f92c40e8183a2124d8d3ce15d16361ca6714ca9a5",
+      "title": "文字与结果",
       "pages": [
-        16,
-        17
-      ]
-    },
-    {
-      "file": "references/product.md",
-      "sha256": "93d6bc494fbbdb30ed4b803e56e6bfb8207c5c8b3d15009547a0bf9748aac767",
-      "title": "在使用过程中评设计",
-      "pages": [
-        17,
-        21
+        4,
+        4
       ]
     },
     {
       "file": "references/flows.md",
-      "sha256": "ff64e7fbb1ee43a34b7fe17a168a9c6d0e9e44b395105b0f5b8a2dc1d26d097e",
-      "title": "任务与交互",
+      "sha256": "a78855f7e0264cb3ceb456b402e74dcf8aeee4b4e09341eb5741a956b914e66f",
+      "title": "交互与连续使用",
       "pages": [
-        21,
-        23
+        5,
+        5
       ]
     },
     {
       "file": "references/finish.md",
-      "sha256": "1852775f1330b41e2fa097bb54820a98b323cf0ad113d9b667f77a62731fd74f",
-      "title": "布局复审与细节精修",
+      "sha256": "4aa8079ca9d7cde8a374d287aa48571896e63d0817cb053e899171eb23f803d5",
+      "title": "控件与深层操作",
       "pages": [
-        23,
-        26
+        6,
+        6
       ]
     },
     {
       "file": "references/motion.md",
-      "sha256": "247a6a7fc473f00a10d17e6f8dac25c5321e34f12dd8905bd859cfd3461eb280",
-      "title": "动效编排与手感",
+      "sha256": "13982dbc90f2c274bcb3ccbb56830b349dbbe1aa863dfa5fbc73a030a16c3811",
+      "title": "动效与手感",
       "pages": [
-        26,
-        28
-      ]
-    },
-    {
-      "file": "references/toolkit.md",
-      "sha256": "37f662504c65c54112c761407879a6736c916cf85644610d1590ca5c5cb823af",
-      "title": "组件、视觉资源与动效",
-      "pages": [
-        28,
-        29
+        7,
+        7
       ]
     },
     {
       "file": "references/verification.md",
-      "sha256": "bf821b67632326f87c2fe4e416451412c00baf6e1987c13759727fac508c0549",
-      "title": "在真实界面验收",
+      "sha256": "8f8b9f235cad36c495e3047aaffcfd5f4f275ea7121fe099ebbb61e71f1040da",
+      "title": "复查与交付",
       "pages": [
-        29,
-        35
+        8,
+        8
       ]
-    },
-    {
-      "file": "manual/exercises.txt",
-      "sha256": "77b6a19bd63a91a859181ffa506297bdba56c88179fa755204d78626fbd6689c",
-      "title": "互动练习",
-      "pages": [
-        35,
-        38
-      ]
-    },
-    {
-      "file": "manual/typelab.txt",
-      "sha256": "5139a007cc5edd3a183a38770d7892acad92be6e68eea05c045fff542453afe4",
-      "title": "字体试排",
-      "pages": [
-        38,
-        38
-      ]
-    },
-    {
-      "file": "manual/index.txt",
-      "sha256": "6ffaf028eb871150ebff5d048bd0ff1543369bb5d4f431adf8b2dc7569440a47",
-      "title": "资料索引",
-      "pages": [
-        38,
-        43
-      ]
-    },
-    {
-      "file": "manual/credits.txt",
-      "sha256": "88ac86f6899a66f59178bd6cd4243923bc3a2a334722f9d7aaf5005548fdaef1",
-      "title": "图像与字体来源",
-      "pages": [
-        43,
-        47
-      ]
-    }
-  ],
-  "views": [
-    {
-      "file": "manual/views/times.jpg",
-      "title": "两种数字宽度。回看同一页的数字对照，可改变时间和整段宽度。",
-      "originals": []
-    },
-    {
-      "file": "manual/views/type.jpg",
-      "title": "四款字体，同一句话。试排可改字重、字号和字距。",
-      "originals": []
-    },
-    {
-      "file": "manual/views/screens.jpg",
-      "title": "松汀旅舍、小满修理铺、版外字展、禾仓工作台、弧面台灯、字里小刊",
-      "originals": [
-        "assets/stay.jpg",
-        "assets/repair.jpg",
-        "assets/lettering.jpg",
-        "assets/queue.jpg",
-        "assets/tilt.jpg",
-        "assets/reading.jpg"
-      ]
-    },
-    {
-      "file": "manual/views/compare.jpg",
-      "title": "同一份内容怎样选稿、两种预约体验",
-      "originals": [
-        "assets/selection.jpg",
-        "assets/continuity.jpg"
-      ]
-    },
-    {
-      "file": "manual/views/letters.jpg",
-      "title": "字距与断行、菜谱中大字和小字的分工、四种选择面板",
-      "originals": [
-        "assets/optics.jpg",
-        "assets/typeproof.jpg",
-        "assets/choices.jpg"
-      ]
-    },
-    {
-      "file": "manual/views/work.jpg",
-      "title": "同一间客房，三种看法、何时把空间留给图像、换一个要求，重新选一次",
-      "originals": [
-        "assets/modes.jpg",
-        "assets/purpose.jpg",
-        "assets/record.jpg"
-      ]
-    },
-    {
-      "file": "manual/views/results.jpg",
-      "title": "商品页的四个状态、预览、导出和实际使用、读数与实时反馈",
-      "originals": [
-        "assets/sequence.jpg",
-        "assets/output.jpg",
-        "assets/meter.jpg"
-      ]
-    },
-    {
-      "file": "manual/views/boundary.jpg",
-      "title": "同一次切换的中间帧。看看「文章」二字，离线手册的动效章节可拖动复查。",
-      "originals": []
-    },
-    {
-      "file": "manual/views/cases-a.jpg",
-      "title": "互动练习 · 渡口唱片、渡口电台、折幕小剧场、夜航影展、Rapport、半勺菜谱",
-      "originals": []
-    },
-    {
-      "file": "manual/views/cases-b.jpg",
-      "title": "互动练习 · 松汀旅舍、小满修理铺、弧面台灯、禾仓工作台、字里小刊、版外字展、练琴节拍器",
-      "originals": []
     }
   ],
   "media": [
     {
-      "file": "manual/views/times.jpg",
-      "sha256": "edbfeee32b54b0d5ddf9d5907d4afa6770275ad5523eae2730335368cde45148"
+      "file": "manual/views/space.png",
+      "sha256": "b6372ce02a40386364fa730d015e92363ddceefff524cc515e65b68a74e6f095"
     },
     {
-      "file": "manual/views/type.jpg",
-      "sha256": "0bf9b5372825a4f869dbfea67333d45016f9ff66ca7cd6365ac5fd9fc77bbadc"
+      "file": "manual/views/time.png",
+      "sha256": "2d0144d0dc5fb377f12d4161b64b97747d5f9ac2a8fc7d4a6a4702944d9b7fed"
+    }
+  ],
+  "views": [
+    {
+      "file": "manual/views/space.png",
+      "title": "同组收紧与跨列留空"
     },
     {
-      "file": "manual/views/screens.jpg",
-      "sha256": "9ad1f159573d0b8f20638b8187e840dd1eca72a358dff6e1a1915c47b5d0b1d6"
-    },
-    {
-      "file": "manual/views/compare.jpg",
-      "sha256": "a1c93cf709739a984e0a5bac421a2d271db63839b797ed86a880739109d19135"
-    },
-    {
-      "file": "manual/views/letters.jpg",
-      "sha256": "5efae46d237f5767a43ba21e60c19d9615a20c92cf0d6274958d4175ff75b1f3"
-    },
-    {
-      "file": "manual/views/work.jpg",
-      "sha256": "f8e634f1d010d4988a6887e77d9b5d7f7b6d23d261794489bbd3449f5f5bb8fa"
-    },
-    {
-      "file": "manual/views/results.jpg",
-      "sha256": "52a3ffe4b48f7f3b165977df8f0c2a7111cf19b17f27ab5e06928b04ebb77434"
-    },
-    {
-      "file": "manual/views/boundary.jpg",
-      "sha256": "23536ac2e8a5c787ea53d7e6127e117f6a7bb8cc53b51dbe7a90ca94cdc73a6b"
-    },
-    {
-      "file": "manual/views/cases-a.jpg",
-      "sha256": "824d0096b644d5e3e833f4a9697ddfb45d67540aafd4fc232d3bb45beee08fde"
-    },
-    {
-      "file": "manual/views/cases-b.jpg",
-      "sha256": "e8c389c1c9dcb086b79c677f39be0628f450ec8d5ec030da569d47cbaff25918"
-    },
-    {
-      "file": "assets/stay.jpg",
-      "sha256": "ac5ccc1bb75c4eb95f2cfd9345bb84aa7e1ce8378e1c8aeb46c8d2fa181ff908"
-    },
-    {
-      "file": "assets/repair.jpg",
-      "sha256": "9c74bfe1e40f9ce28f0f25c203f9d8df10d4edcbf26b9c34fa3aa15fa1c7ed9c"
-    },
-    {
-      "file": "assets/lettering.jpg",
-      "sha256": "e4b3954ad9f60175ee640011aacfb041aa1540168364425b36c8460cab748cdf"
-    },
-    {
-      "file": "assets/queue.jpg",
-      "sha256": "c573cbbb133b81340db916d4e6b9869e114e8799a27271759465b515c9b0a5af"
-    },
-    {
-      "file": "assets/tilt.jpg",
-      "sha256": "463fe76c3d4fa232d23b1033c80edaa4c34d107a88b619b48a2f97a39be1c677"
-    },
-    {
-      "file": "assets/reading.jpg",
-      "sha256": "5935bb37121915324ad81ad7fb93442f85c96e8b4a3c8bb011247d5b73d93c6c"
-    },
-    {
-      "file": "assets/selection.jpg",
-      "sha256": "e0c59c4533f6fcbab4f95366c7d7536b53ddf518b2d09079fd36c1b805a6e69e"
-    },
-    {
-      "file": "assets/continuity.jpg",
-      "sha256": "ec774f5f64ae82a77206030b057269b25558fb1e1a7be8d69d6ad5c3792944a8"
-    },
-    {
-      "file": "assets/optics.jpg",
-      "sha256": "722c9f9ff2fe45958b62cb00aa3962941623da1aefd89c6f5a417bf9286dc3b8"
-    },
-    {
-      "file": "assets/typeproof.jpg",
-      "sha256": "1c4e21310cd03069ea2ed81aded6680e60dc59bf5b42f4e22f8c5028f905b1f2"
-    },
-    {
-      "file": "assets/choices.jpg",
-      "sha256": "ff0fcefbb48981af7ed672bcd64637cd72517594e07183a8df31457c89b9655d"
-    },
-    {
-      "file": "assets/modes.jpg",
-      "sha256": "2bf3a324eb1a19edad75bcb08a9414ddbf8c4f38857e4d05606686a54e0fac8c"
-    },
-    {
-      "file": "assets/purpose.jpg",
-      "sha256": "36559725bd1f2033099c3c40d146e1bb59ce169a9dc15044aa369cefcc466b56"
-    },
-    {
-      "file": "assets/record.jpg",
-      "sha256": "f4f54a7ec91a1cece921be47999f6bb24088eaff3b44901d0d857b550379ede3"
-    },
-    {
-      "file": "assets/sequence.jpg",
-      "sha256": "c98a852072724214d68dfa199be49d26789b40bf66c856494bc5678dab001afc"
-    },
-    {
-      "file": "assets/output.jpg",
-      "sha256": "2f894b801b153f226bc0c4831dca6b89c407ab5336c6adce4a110de87b1d2ea8"
-    },
-    {
-      "file": "assets/meter.jpg",
-      "sha256": "8671018abe85f6e364a43c7c24d85f08af979e67a0dd420a37e005f6f01920fb"
-    },
-    {
-      "file": "manual/index.html",
-      "sha256": "08ee89dc589bcf5c00cb08b27d098786b0b593cdad32979a48b3c4303414557c"
-    },
-    {
-      "file": "manual/order.txt",
-      "sha256": "bd1961467b75e1567d6d6219028022b7dfe60c6866ad2ba3a7b2dc3b6f69ddc2"
+      "file": "manual/views/time.png",
+      "title": "文字和色块经过交界时的对比"
     }
   ],
   "local": {
     "core": {
-      "title": "局部必读核心",
+      "title": "核心",
       "sections": [
         [
-          "references/product.md",
-          "在最普通的位置建立品质"
-        ],
-        [
           "references/verification.md",
-          "选合适的证据"
+          "回到实际画面"
         ]
       ],
       "images": []
@@ -375,33 +109,41 @@
       "sections": [
         [
           "references/finish.md",
-          "原大看字面和空隙"
-        ],
-        [
-          "references/verification.md",
-          "查按钮为什么跳动"
+          "字面与热区"
         ]
       ],
       "images": []
     },
     "table": {
-      "title": "表格列与对齐",
+      "title": "表格",
       "sections": [
         [
-          "references/flows.md",
-          "工作台、后台、仪表盘"
+          "references/direction.md",
+          "把空间给谁"
+        ],
+        [
+          "references/direction.md",
+          "移动一处留白"
+        ],
+        [
+          "references/finish.md",
+          "单项放回一整屏"
+        ],
+        [
+          "references/finish.md",
+          "字面与热区"
         ],
         [
           "references/typography.md",
-          "裁短以后还认得出来吗"
+          "对齐变化的值"
         ],
         [
-          "references/typography.md",
-          "三处容易漏看的细节"
+          "references/content.md",
+          "核对数字与承诺"
         ]
       ],
       "images": [
-        "assets/optics.jpg"
+        "manual/views/space.png"
       ]
     },
     "type": {
@@ -409,106 +151,146 @@
       "sections": [
         [
           "references/typography.md",
-          "三处容易漏看的细节"
+          "先定读得最多的字"
         ],
         [
           "references/typography.md",
-          "加载与回退"
-        ]
-      ],
-      "images": [
-        "assets/optics.jpg"
-      ]
-    },
-    "copy": {
-      "title": "文案与提示",
-      "sections": [
-        [
-          "references/content.md",
-          "选语气、删套话"
+          "校字面和断行"
         ],
         [
-          "references/content.md",
-          "为同一件事写一整条流程"
+          "references/typography.md",
+          "对齐变化的值"
         ]
       ],
       "images": []
     },
     "spacing": {
-      "title": "间距与边界",
+      "title": "间距",
       "sections": [
         [
-          "references/finish.md",
-          "原大看字面和空隙"
+          "references/direction.md",
+          "把空间给谁"
+        ],
+        [
+          "references/direction.md",
+          "移动一处留白"
         ],
         [
           "references/finish.md",
-          "找到必须一直看见的部分"
+          "字面与热区"
+        ]
+      ],
+      "images": [
+        "manual/views/space.png"
+      ]
+    },
+    "copy": {
+      "title": "文案",
+      "sections": [
+        [
+          "references/content.md",
+          "把话写在决定之前"
+        ],
+        [
+          "references/content.md",
+          "核对数字与承诺"
         ]
       ],
       "images": []
     },
     "menu": {
-      "title": "菜单与选择器",
+      "title": "菜单与选择",
       "sections": [
         [
           "references/finish.md",
-          "把控件打开再定稿"
+          "字面与热区"
         ],
         [
           "references/finish.md",
-          "走到二级和三级"
+          "选组件"
         ],
         [
-          "references/product.md",
-          "从键盘和触屏走完"
+          "references/finish.md",
+          "打开后再定稿"
+        ],
+        [
+          "references/flows.md",
+          "让原对象接手"
+        ],
+        [
+          "references/flows.md",
+          "输入与改错"
         ]
       ],
-      "images": [
-        "assets/choices.jpg"
-      ]
+      "images": []
     },
     "form": {
-      "title": "表单与字段反馈",
+      "title": "表单",
       "sections": [
         [
-          "references/finish.md",
-          "把控件打开再定稿"
+          "references/flows.md",
+          "动作到底作用于谁"
         ],
         [
           "references/flows.md",
-          "注册、表单、预约、设置"
+          "输入与改错"
         ],
         [
-          "references/flows.md",
-          "用情境决定状态"
+          "references/content.md",
+          "把话写在决定之前"
         ]
       ],
       "images": []
     },
     "motion": {
-      "title": "局部动效",
+      "title": "动效",
       "sections": [
         [
           "references/motion.md",
-          "同一个动作试两次"
+          "动什么，哪里不动"
         ],
         [
           "references/motion.md",
-          "看滑块经过的那个字"
-        ],
-        [
-          "references/motion.md",
-          "让中途改变主意也顺手"
-        ],
-        [
-          "references/motion.md",
-          "看中间，也看人手"
+          "调速度，看交界"
         ]
       ],
       "images": [
-        "manual/views/boundary.jpg"
+        "manual/views/time.png"
       ]
     }
-  }
+  },
+  "support": [
+    {
+      "file": "SKILL.md",
+      "sha256": "82f4c65d41bd53efa3b7d946d7bc63ef2a3636756da178cdfba908f984ba10cc"
+    },
+    {
+      "file": "agents/openai.yaml",
+      "sha256": "68bdb7961fb569fd6c595c685aa2f49d254d2df2e484ed65f18246729f89216d"
+    },
+    {
+      "file": "manual/order.txt",
+      "sha256": "7df8e1662c92af7d09318a40998f5695e33bff498791c5cada206e0bf21fd16e"
+    },
+    {
+      "file": "manual/index.html",
+      "sha256": "28ec09783d994ddda3d7a8de0d292272017d69d0508f3b34b89958a538814ed1"
+    },
+    {
+      "file": "scripts/capture.py",
+      "sha256": "6c4a9871852e129cfa308d11f2a3213333e1c340167da2b9ca242de6b27a04f8"
+    },
+    {
+      "file": "scripts/compare.py",
+      "sha256": "50867145105ee00eadb2e04676b644998da8ca0beab6482156839322509799b3"
+    },
+    {
+      "file": "scripts/observe.py",
+      "sha256": "69814a678107c198d3cb2f92c8406d032ac6bab9f9b2b699a2d20b9f0915d047"
+    },
+    {
+      "file": "scripts/read_handbook.py",
+      "sha256": "ece4937e6abf9fdca760233435bda1ac7645779f1aeaff1be235f091678834e9"
+    }
+  ]
 }

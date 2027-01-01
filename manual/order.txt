@@ -1,40 +1,54 @@
 《前端设计手册》
-明确的局部小改先读 SKILL.md，再按 references/verification.md 的「局部小改读哪些内容」读完核心、指定小节和配图。完整任务按以下顺序通读。文件路径相对于技能根目录，页码对应分页阅读工具。相邻两章可能在同一页交接。
-第 1–2 页　从成品学什么　references/standards.md
-第 2 页　快速调用　manual/intro.txt
-第 2–4 页　Skill 正文　SKILL.md
-第 4–6 页　实图与选稿　references/studio.md
-第 6–9 页　怎样把一稿磨到成品　references/critique.md
-第 9–12 页　视觉与构图　references/direction.md
-第 12–16 页　字体与排印　references/typography.md
-第 16–17 页　文字与内容　references/content.md
-第 17–21 页　在使用过程中评设计　references/product.md
-第 21–23 页　任务与交互　references/flows.md
-第 23–26 页　布局复审与细节精修　references/finish.md
-第 26–28 页　动效编排与手感　references/motion.md
-第 28–29 页　组件、视觉资源与动效　references/toolkit.md
-第 29–35 页　在真实界面验收　references/verification.md
-第 35–38 页　互动练习　manual/exercises.txt
-第 38 页　字体试排　manual/typelab.txt
-第 38–43 页　资料索引　manual/index.txt
-第 43–47 页　图像与字体来源　manual/credits.txt
+完整任务按顺序读完下列正文，再逐张看两幅原理图。已读的 SKILL.md 为执行入口。路径均相对技能目录。
 
-逐张用看图工具查看。需辨字、看边缘或判断局部时，打开对应原大图。
-· manual/views/times.jpg　两种数字宽度。回看同一页的数字对照，可改变时间和整段宽度。
-· manual/views/type.jpg　四款字体，同一句话。试排可改字重、字号和字距。
-· manual/views/screens.jpg　松汀旅舍、小满修理铺、版外字展、禾仓工作台、弧面台灯、字里小刊
-  原大图　assets/stay.jpg　assets/repair.jpg　assets/lettering.jpg　assets/queue.jpg　assets/tilt.jpg　assets/reading.jpg
-· manual/views/compare.jpg　同一份内容怎样选稿、两种预约体验
-  原大图　assets/selection.jpg　assets/continuity.jpg
-· manual/views/letters.jpg　字距与断行、菜谱中大字和小字的分工、四种选择面板
-  原大图　assets/optics.jpg　assets/typeproof.jpg　assets/choices.jpg
-· manual/views/work.jpg　同一间客房，三种看法、何时把空间留给图像、换一个要求，重新选一次
-  原大图　assets/modes.jpg　assets/purpose.jpg　assets/record.jpg
-· manual/views/results.jpg　商品页的四个状态、预览、导出和实际使用、读数与实时反馈
-  原大图　assets/sequence.jpg　assets/output.jpg　assets/meter.jpg
-· manual/views/boundary.jpg　同一次切换的中间帧。看看「文章」二字，离线手册的动效章节可拖动复查。
-· manual/views/cases-a.jpg　互动练习 · 渡口唱片、渡口电台、折幕小剧场、夜航影展、Rapport、半勺菜谱
-· manual/views/cases-b.jpg　互动练习 · 松汀旅舍、小满修理铺、弧面台灯、禾仓工作台、字里小刊、版外字展、练琴节拍器
+01　产品结构与路径　references/product.md
+02　整屏主次与取舍　references/direction.md
+03　字体与排印　references/typography.md
+04　文字与结果　references/content.md
+05　交互与连续使用　references/flows.md
+06　控件与深层操作　references/finish.md
+07　动效与手感　references/motion.md
+08　复查与交付　references/verification.md
 
-离线操作版　manual/index.html
-打开阅读、互动练习、字体试排或资料索引，也可直接访问 #read/standards、#cases、#fonts 和 #index。
+manual/views/space.png　同组收紧与跨列留空
+manual/views/time.png　文字和色块经过交界时的对比
+
+局部小改读核心，再合并本题全部适用主题，重复小节只读一次。每一项所列章内按小标题读到下一个同级标题。
+
+core　核心
+references/verification.md　回到实际画面
+
+button　按钮与图标
+references/finish.md　字面与热区
+
+table　表格
+references/direction.md　把空间给谁 ／ 移动一处留白
+references/finish.md　单项放回一整屏 ／ 字面与热区
+references/typography.md　对齐变化的值
+references/content.md　核对数字与承诺
+manual/views/space.png
+
+type　字体与排印
+references/typography.md　先定读得最多的字 ／ 校字面和断行 ／ 对齐变化的值
+
+spacing　间距
+references/direction.md　把空间给谁 ／ 移动一处留白
+references/finish.md　字面与热区
+manual/views/space.png
+
+copy　文案
+references/content.md　把话写在决定之前 ／ 核对数字与承诺
+
+menu　菜单与选择
+references/finish.md　字面与热区 ／ 选组件 ／ 打开后再定稿
+references/flows.md　让原对象接手 ／ 输入与改错
+
+form　表单
+references/flows.md　动作到底作用于谁 ／ 输入与改错
+references/content.md　把话写在决定之前
+
+motion　动效
+references/motion.md　动什么，哪里不动 ／ 调速度，看交界
+manual/views/time.png
+
+可用 manual/index.html 离线阅读同一份手册。字体试排与速度对照供需要时使用。
